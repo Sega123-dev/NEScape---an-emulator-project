@@ -89,6 +89,34 @@ These are the latest screenshots of emulator running famous NES games.
 
 **NOTE:** This is not a production-ready software and it is still in early access phase.Expect bugs,inaccurate behaviour and compatiblity issues. This software is made purely for educational purpose so I can improve my programming skills.
 
+## How to play
+
+### Early access/Pre-releases
+
+1. Clone this repository
+2. Go the the **cartridge** folder
+3. Put your ROM inside of the root of the cartridge folder
+4. Double click the nescape.exe 
+5.Enjoy!
+
+### 1.0.0+ releases
+
+WIP
+
+### Controls
+
+| Action | Player 1 | Player 2 |
+|:---|:---:|:---:|
+| **A** | `J` | `I` |
+| **B** | `K` | `O` |
+| **Select** | `Left Shift` | `Right Shift` |
+| **Start** | `Return` | `Backspace` |
+| **Up** | `W` | `↑` |
+| **Down** | `S` | `↓` |
+| **Left** | `A` | `←` |
+| **Right** | `D` | `→` |
+
+
 ## Goals for the future
 
 I am happy to announce that this emulator is done at it's core but still it is not qualified yet for a full release.For a full 1.0.0 version,i need to implement:
