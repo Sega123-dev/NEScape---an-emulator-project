@@ -6,7 +6,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Mappers-7-00bfff?style=for-the-badge" />
  <img src="https://img.shields.io/badge/Game_Compatibility-83%25-ff8800?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Tested_ROMs-57-239120?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Tested_ROMs-72-239120?style=for-the-badge" />
 </p>
 
 # NEScape
@@ -89,6 +89,34 @@ These are the latest screenshots of emulator running famous NES games.
 
 **NOTE:** This is not a production-ready software and it is still in early access phase.Expect bugs,inaccurate behaviour and compatiblity issues. This software is made purely for educational purpose so I can improve my programming skills.
 
+## How to play
+
+### Early access/Pre-releases
+
+1. Clone this repository
+2. Go the the **cartridge** folder
+3. Put your ROM inside of the root of the cartridge folder
+4. Double click the nescape.exe 
+5.Enjoy!
+
+### 1.0.0+ releases
+
+WIP
+
+### Controls(Keyboard only)
+
+| Action | Player 1 | Player 2 |
+|:---|:---:|:---:|
+| **A** | `J` | `I` |
+| **B** | `K` | `O` |
+| **Select** | `Left Shift` | `Right Shift` |
+| **Start** | `Return` | `Backspace` |
+| **Up** | `W` | `↑` |
+| **Down** | `S` | `↓` |
+| **Left** | `A` | `←` |
+| **Right** | `D` | `→` |
+| **Zapper** | `Left Click` | `Left Click` |
+
 ## Goals for the future
 
 I am happy to announce that this emulator is done at it's core but still it is not qualified yet for a full release.For a full 1.0.0 version,i need to implement:
@@ -113,7 +141,7 @@ After the implementation of needed features and correction of the emulator to ma
 This emulator is developed or it will be developed with these specific technologies:
 
 [![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)](https://learn.microsoft.com/en-us/dotnet/csharp/)
-[![WPF](https://img.shields.io/badge/WPF-512BD4?style=for-the-badge&logo=windows&logoColor=white)](https://learn.microsoft.com/en-us/dotnet/desktop/wpf/)
+[![Qt](https://img.shields.io/badge/Qt-512BD4?style=for-the-badge&logo=windows&logoColor=white)](https://qt.io/)
 [![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white)](https://cmake.org/)
 [![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)](https://isocpp.org/)
 [![inih](https://img.shields.io/badge/inih-555555?style=for-the-badge&logo=files&logoColor=white)](https://github.com/benhoyt/inih)
