@@ -11,7 +11,7 @@ On this page,I will cover the games that are supported by this emulator.Every ga
 
 # Tested games
 
-These are the games that are tested and proven to work properly(but emulator is not limited to them!):
+These are the games that are tested and proven to work by the criteria above(but emulator is not limited to them!):
 
   ## List - Commerical games
 
