@@ -103,7 +103,7 @@ These are the latest screenshots of emulator running famous NES games.
 
 WIP
 
-### Controls
+### Controls(Keyboard only)
 
 | Action | Player 1 | Player 2 |
 |:---|:---:|:---:|
@@ -115,7 +115,7 @@ WIP
 | **Down** | `S` | `↓` |
 | **Left** | `A` | `←` |
 | **Right** | `D` | `→` |
-
+| **Zapper** | `Left Click` | `Left Click` |
 
 ## Goals for the future
 
