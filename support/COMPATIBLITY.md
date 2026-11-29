@@ -47,6 +47,13 @@ These are the games that are tested and proven to work properly(but emulator is 
   - Ducktales 2
   - 1943: The Battle of Midway
   - Cadillac
+  - 3-D Battles of World Runner,The
+  - Casino Kid 
+  - Casino Kid 2
+  - Alfred Chicken
+  - Amagon
+  - Archon
+  - Blades of Steel
   
   ### CNROM
 
@@ -63,7 +70,18 @@ These are the games that are tested and proven to work properly(but emulator is 
   - Tetris 
   - Tetris 2
   - Metroid
-  
+  - Castlevania II: Simon's Quest
+  - Air Fortress
+  - Airwolf
+  - Dr.Mario
+  - Ferrari Grand Prix Challenge
+  - Zelda II: The Adventure of Link
+  - Sky Shark
+  - Xhenophobe
+  - Final Fantasy II
+  - Robin Hood - Prince of Thieves
+  - Teenage Mutant Ninja Turtles
+  - Ultima: Exodus
   
   ### MMC3
 
