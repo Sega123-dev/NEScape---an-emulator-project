@@ -119,6 +119,7 @@ These are the games that are tested and proven to work by the criteria above(but
   - Jurassic Park
   - Jackie Chan
   - Kabuki: Quantum Fighter
+  - Mega Man 3
   - Mega Man 4
   - Mega Man 5
   - Mega Man 6
