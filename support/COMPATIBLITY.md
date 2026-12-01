@@ -62,10 +62,9 @@ These are the games that are tested and proven to work by the criteria above(but
   - Arkanoid
   - Donkey Kong Classics
   - Alpha Mission
-  - Mighty Bomb Jack
+  - El Destructor
   - Karate Kid,The
   - Kung Fu Heroes
-  - Monster Truck Rally
   - Friday the 13th
   - Championship Bowling
   - Dragon Quest
@@ -77,6 +76,7 @@ These are the games that are tested and proven to work by the criteria above(but
   - Ninja Kid
   - Solomon's Key
   - Tiger-Heli
+  - City Connection
 
   ### MMC1
   
@@ -100,6 +100,7 @@ These are the games that are tested and proven to work by the criteria above(but
   - Robin Hood - Prince of Thieves
   - Teenage Mutant Ninja Turtles
   - Ultima: Exodus
+  - Adventures in The Magic Kingdom
   
   ### MMC3
 
