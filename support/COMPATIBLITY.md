@@ -54,6 +54,12 @@ These are the games that are tested and proven to work by the criteria above(but
   - Amagon
   - Archon
   - Blades of Steel
+  - Bomber King
+  - Life Force
+  - Ikari Warriors
+  - Metal Gear
+  - Prince of Persia
+  - Paperboy 2
   
   ### CNROM
 
