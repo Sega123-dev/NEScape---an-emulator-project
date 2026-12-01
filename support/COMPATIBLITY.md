@@ -59,6 +59,24 @@ These are the games that are tested and proven to work by the criteria above(but
 
   - Adventure Island
   - Gradius
+  - Arkanoid
+  - Donkey Kong Classics
+  - Alpha Mission
+  - Mighty Bomb Jack
+  - Karate Kid,The
+  - Kung Fu Heroes
+  - Monster Truck Rally
+  - Friday the 13th
+  - Championship Bowling
+  - Dragon Quest
+  - Paper Boy
+  - Star Force
+  - Track & Field
+  - Battleship
+  - Booky Man
+  - Ninja Kid
+  - Solomon's Key
+  - Tiger-Heli
 
   ### MMC1
   
