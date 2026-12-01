@@ -88,7 +88,7 @@ These are the games that are tested and proven to work by the criteria above(but
   - Super Mario Bros 3
   - Kirby's Adventure
   - Contra Force
-  - Batman
+  - Tecmo World Cup Soccer
   - Batman Returns
   - Adventure Island II
   - Blue Shadow
