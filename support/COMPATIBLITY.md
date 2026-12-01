@@ -88,6 +88,23 @@ These are the games that are tested and proven to work by the criteria above(but
   - Super Mario Bros 3
   - Kirby's Adventure
   - Contra Force
+  - Batman
+  - Batman Returns
+  - Adventure Island II
+  - Blue Shadow
+  - Cowboy Kid
+  - Days of Thunder
+  - Deja Vu
+  - F-15 Strike Eagle
+  - Final Fantasy III
+  - Indiana Jones and the Temple of Doom
+  - Jurassic Park
+  - Jackie Chan
+  - Kabuki: Quantum Fighter
+  - Mega Man 4
+  - Mega Man 5
+  - Mega Man 6
+  - Nintendo World Cup
     
   ### AxROM
   
