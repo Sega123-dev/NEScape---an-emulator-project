@@ -158,6 +158,17 @@ These are the games that are tested and proven to work by the criteria above(but
   ### Color Dreams
   
   - Silent Assault
+  - Bible Buffet
+  - Galactic Crusader
+  - Crystal Mines
+  - Metal Fighter
+  - Moon Ranger
+  - Raid 2020
+  - Chiller
+  - Spiritual Warfare
+  - P'radikus Conflict
+  - Joshua & Battle of Jericho
+  - Challenge of the Dragon
  
 ## List - Homebrew games
 
