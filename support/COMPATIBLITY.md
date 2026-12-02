@@ -137,6 +137,23 @@ These are the games that are tested and proven to work by the criteria above(but
   - Battletoads
   - Wizards & Warriors
   - Captian Skyhawk
+  - Solstice
+  - Cobra Triangle
+  - Jeopardy!
+  - Marble Madness
+  - Wizards & Warriors III
+  - Time Lord
+  - World Games
+  - WWF Wrestlemania
+  - Arch Rivals: A Basketbrawl!
+  - Cabal
+  - Double Dare
+  - Iron Sword: Wizards & Warriors II
+  - NARC
+  - R.C Pro-Am
+  - R.C Pro-Am II
+  - Battletoads & Double Dragon: The Ultimate Team
+  - Nightmare on Elm Street
   
   ### Color Dreams
   
