@@ -8,8 +8,6 @@ class Color_Dreams : public Mapper
 
 private:
     Mirror mirroring;
-    uint8_t lastCpuValue = 0;
-    uint8_t lastPpuValue = 0;
 
 public:
     std::vector<uint8_t> prg;

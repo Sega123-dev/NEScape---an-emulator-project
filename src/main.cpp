@@ -84,7 +84,6 @@ int main(int argc, char *argv[])
         }
         while (!nes.ppu->frameComplete)
         {
-
             nes.ppu->clock();
             nes.ppu->clock();
             nes.ppu->clock();
