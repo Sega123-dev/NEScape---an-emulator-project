@@ -176,8 +176,19 @@ where `img/logo.rc` contains:
 IDI_ICON1 ICON "logo.ico"
 ```
 
-If the icon does not update in File Explorer after a rebuild, that is the Windows icon cache. Copy the exe to another folder or restart Explorer.
+If the icon does not update in File Explorer after a rebuild,that is the Windows icon cache.Copy the exe to another folder or restart Explorer.
 
+### Debug build
+
+For debugging with gdb,add `-g` and drop `-O2` and `-s`:
+
+```bash
+g++ -g $(find src -name "*.cpp") extern/ini.c img/logo.res $(pkg-config --cflags --static sdl2 SDL2_image) $(pkg-config --libs --static sdl2 SDL2_image) -static -o nescape.exe
+```
+
+### Hiding the console window
+
+Add `-mwindows` to the build command to stop the black console window from appearing alongside the app.You will no longer see console output.
 
 ## Goals for the future
 
