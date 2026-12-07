@@ -4,14 +4,14 @@ On this page,I will cover the games that are supported by this emulator.Every ga
 
 - Game looks decent enough that visual bugs do not interrupt the gameplay
 - Audio is close enough to associate it to the refering game that user is playing
-- Controls work(If you are on version 0.5.0,2 player mode and Zapper are not supported on that version)
+- Controls work(If you are on version 0.5.0, Zapper is not supported on that version)
 - You are able to play the game from start to finish without major setbacks
 
-  **NOTE: ** For testing,the US/EU/JP/World versions of the NES ROMs will be used,format iNES 1.0/2.0 only. Homebrew ROMs are also going to be used for testing,but only the ones that actually are supported based on mapper coverage.This list will cover 200+ games (150+ most popular commercial titles),but it is not limited to only this list.The list will be expanded into database and probably will be not updated in this markdown file.
+  **NOTE:** For testing,the US/EU/JP/World versions of the NES ROMs will be used,format iNES 1.0/2.0 only. Homebrew ROMs are also going to be used for testing,but only the ones that actually are supported based on mapper coverage.This list will cover 200+ games (150+ most popular commercial titles),but it is not limited to only this list.The list will be expanded into database and probably will be not updated in this markdown file.
 
 # Tested games
 
-These are the games that are tested and proven to work properly(but emulator is not limited to them!):
+These are the games that are tested and proven to work by the criteria above(but emulator is not limited to them!):
 
   ## List - Commerical games
 
@@ -54,11 +54,35 @@ These are the games that are tested and proven to work properly(but emulator is 
   - Amagon
   - Archon
   - Blades of Steel
+  - Bomber King
+  - Life Force
+  - Ikari Warriors
+  - Metal Gear
+  - Prince of Persia
+  - Paperboy 2
   
   ### CNROM
 
   - Adventure Island
   - Gradius
+  - Arkanoid
+  - Donkey Kong Classics
+  - Alpha Mission
+  - El Destructor
+  - Karate Kid,The
+  - Kung Fu Heroes
+  - Friday the 13th
+  - Championship Bowling
+  - Dragon Quest
+  - Paper Boy
+  - Star Force
+  - Track & Field
+  - Battleship
+  - Booky Man
+  - Ninja Kid
+  - Solomon's Key
+  - Tiger-Heli
+  - City Connection
 
   ### MMC1
   
@@ -82,22 +106,69 @@ These are the games that are tested and proven to work properly(but emulator is 
   - Robin Hood - Prince of Thieves
   - Teenage Mutant Ninja Turtles
   - Ultima: Exodus
+  - Adventures in The Magic Kingdom
   
   ### MMC3
 
   - Super Mario Bros 3
   - Kirby's Adventure
   - Contra Force
+  - Tecmo World Cup Soccer
+  - Batman Returns
+  - Adventure Island II
+  - Blue Shadow
+  - Cowboy Kid
+  - Days of Thunder
+  - Deja Vu
+  - F-15 Strike Eagle
+  - Final Fantasy III
+  - Indiana Jones and the Temple of Doom
+  - Jurassic Park
+  - Jackie Chan
+  - Kabuki: Quantum Fighter
+  - Mega Man 3
+  - Mega Man 4
+  - Mega Man 5
+  - Mega Man 6
+  - Nintendo World Cup
     
   ### AxROM
   
   - Battletoads
   - Wizards & Warriors
   - Captian Skyhawk
+  - Solstice
+  - Cobra Triangle
+  - Jeopardy!
+  - Marble Madness
+  - Wizards & Warriors III
+  - Time Lord
+  - World Games
+  - WWF Wrestlemania
+  - Arch Rivals: A Basketbrawl!
+  - Cabal
+  - Double Dare
+  - Iron Sword: Wizards & Warriors II
+  - NARC
+  - R.C Pro-Am
+  - R.C Pro-Am II
+  - Battletoads & Double Dragon: The Ultimate Team
+  - Nightmare on Elm Street
   
   ### Color Dreams
   
   - Silent Assault
+  - Bible Buffet
+  - Galactic Crusader
+  - Crystal Mines
+  - Metal Fighter
+  - Moon Ranger
+  - Raid 2020
+  - Chiller
+  - Spiritual Warfare
+  - P'radikus Conflict
+  - Joshua & Battle of Jericho
+  - Challenge of the Dragon
  
 ## List - Homebrew games
 
