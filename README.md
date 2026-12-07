@@ -121,6 +121,8 @@ WIP
 
 This project is built with g++ (MinGW-w64) and links SDL2 and SDL2_image statically(for the 0.5.0,planned to ditch SDL_Image for better optimization), so the finished nescape.exe runs without any DLLs.
 
+### Windows
+
 For the build you need:
 
 - Windows 10/11 64-bit
@@ -189,6 +191,8 @@ g++ -g $(find src -name "*.cpp") extern/ini.c img/logo.res $(pkg-config --cflags
 ### Hiding the console window
 
 Add `-mwindows` to the build command to stop the black console window from appearing alongside the app.You will no longer see console output.
+
+### Linux and MacOS is not supported yet.
 
 ## Goals for the future
 
