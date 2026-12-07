@@ -117,6 +117,68 @@ WIP
 | **Right** | `D` | `→` |
 | **Zapper** | `Left Click` | `Left Click` |
 
+## Build
+
+This project is built with g++ (MinGW-w64) and links SDL2 and SDL2_image statically(for the 0.5.0,planned to ditch SDL_Image for better optimization), so the finished nescape.exe runs without any DLLs.
+
+For the build you need:
+
+- Windows 10/11 64-bit
+- MSYS2(provides MinGW-w64,g++, pkg-config and the SDL2 libraries)
+- Git(optional,only if you clone the repo)
+
+After you install necessary software,run:
+
+```bash
+pacman -Syu
+```
+
+If it asks you to close the terminal,close it,reopen **MSYS2 UCRT64**,and run it once more.Then install everything the emulator needs:
+
+```bash
+pacman -S --needed mingw-w64-ucrt-x86_64-gcc \
+                   mingw-w64-ucrt-x86_64-pkgconf \
+                   mingw-w64-ucrt-x86_64-SDL2 \
+                   mingw-w64-ucrt-x86_64-SDL2_image
+```
+
+Clone the repo if not already:
+
+```bash
+git clone https://github.com/Sega123-dev/NEScape---an-emulator-project.git
+cd NES-Emulator
+```
+
+And finally,build the emulator:
+
+```bash
+g++ -O2 $(find src -name "*.cpp") extern/ini.c img/logo.res $(pkg-config --cflags --static sdl2 SDL2_image) $(pkg-config --libs --static sdl2 SDL2_image) -static -s -o nescape.exe
+```
+
+Run the .exe:
+
+```bash
+./nescape.exe
+```
+or double-click on the executable.
+
+### Optional: Rebuild the icon
+
+`img/logo.res` is already included.You only need to rebuild it if you change the icon.It is compiled from an `.rc` file that points to your `.ico`:
+
+```bash
+windres img/logo.rc -O coff -o img/logo.res
+```
+
+where `img/logo.rc` contains:
+
+```rc
+IDI_ICON1 ICON "logo.ico"
+```
+
+If the icon does not update in File Explorer after a rebuild, that is the Windows icon cache. Copy the exe to another folder or restart Explorer.
+
+
 ## Goals for the future
 
 I am happy to announce that this emulator is done at it's core but still it is not qualified yet for a full release.For a full 1.0.0 version,i need to implement:
