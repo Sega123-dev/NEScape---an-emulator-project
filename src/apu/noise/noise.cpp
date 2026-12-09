@@ -32,7 +32,8 @@ void NoiseChannel::write(uint16_t addr, uint8_t value)
         break;
 
     case 0x400F:
-        lengthCounter = lengthTable[(value >> 3) & 0x1F];
+        if (enabled)
+            lengthCounter = lengthTable[(value >> 3) & 0x1F];
         envelopeRestart = true;
         break;
     }

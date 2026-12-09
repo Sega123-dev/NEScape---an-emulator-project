@@ -230,7 +230,7 @@ void APU::clockFrameCounter()
 
         case 29828:
         case 29829: // nothing
-        case 29830:
+        case 29831:
             if (!IRQFire)
                 frameIRQ = true;
 
@@ -327,7 +327,7 @@ bool APU::initAudio()
     want.freq = 44100;
     want.format = AUDIO_F32SYS;
     want.channels = 1;
-    want.samples = 512;
+    want.samples = 1024;
     want.callback = APU::audioCallback;
     want.userdata = this;
 
