@@ -199,13 +199,17 @@ Add `-mwindows` to the build command to stop the black console window from appea
 I am happy to announce that this emulator is done at it's core but still it is not qualified yet for a full release.For a full 1.0.0 version,i need to implement:
 - Accurate CPU timing and sprite zero hit corrections
 - Finish the configuration,as it is a bare file with controller functionality only
-- Optimize the audio,as it currently uses the expensive ring buffer,slowing emulation in some cases
+- Optimize the audio,as it currently uses the expensive erase() ,slowing emulation in some cases
 - Proper User Interface,which supports loading previous games without touching the bare .nes files
 - Save states,as currently save states or battery-backed saving is not yet supported
 - Proper database of all games that this emulator can run
 - Rewrite of architecture of specific parts to hit better accuracy of this legacy hardware
 - Corrections in terms of AxROM mapper issue 
 - Full support of Zapper,so we can further support Duck Hunt specifically
+
+## Finished
+
+- Implemented a ring buffer with better accuracy and audio quality
 
 After the implementation of needed features and correction of the emulator to match the hardware closer,for future versions I will implement a series of compentent features that could push this software into a territory of serious products:
 - Website where people interested in this type of software can browse the supported database,hardware documentation and be able to properly download this product.
