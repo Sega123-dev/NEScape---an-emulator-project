@@ -6,6 +6,9 @@
 #include "dmc/dmc.hpp"
 #include "audio_filter/filter.hpp"
 #include <SDL2/SDL.h>
+#include <atomic>
+#include <array>
+#include <cstddef>
 
 #pragma once
 using namespace std;
@@ -21,7 +24,14 @@ public:
     void shutdownAudio();
 
     static void audioCallback(void *userdata, Uint8 *stream, int len);
+    static constexpr size_t RING_SIZE = 8192;
+    static constexpr size_t RING_MASK = RING_SIZE - 1;
 
+    std::array<float, RING_SIZE> ring{};
+    std::atomic<size_t> readIdx{0};
+    std::atomic<size_t> writeIdx{0};
+
+    bool pushSample(float s);
     PulseChannel pulse1;
     PulseChannel pulse2;
     TriangleChannel triangle;
@@ -36,7 +46,7 @@ public:
 
     uint32_t frameCounter;
 
-    double sampleRate = 48000;
+    double sampleRate = 44100;
     double sampleAccumulator = 0;
     double sampleTimer = 0.0;
     double mixedOutput = 0.0f;
@@ -63,6 +73,8 @@ public:
     void clockFrameCounter();
     void clockQuarterFrame();
     void clockHalfFrame();
+
+    size_t fill() const;
 
     std::mutex audioMutex;
 };

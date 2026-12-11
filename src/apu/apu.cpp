@@ -280,18 +280,27 @@ double APU::mix()
 
 const int CPU_FREQUENCY = 1789773;
 
+bool APU::pushSample(float s)
+{
+    size_t w = writeIdx.load(std::memory_order_relaxed);
+    size_t next = (w + 1) & RING_MASK;
+
+    if (next == readIdx.load(std::memory_order_acquire))
+        return false; // full, drop the sample
+
+    ring[w] = s;
+    writeIdx.store(next, std::memory_order_release);
+    return true;
+}
+
 void APU::generateSamples()
 {
-
     sampleTimer += sampleRate;
 
     if (sampleTimer >= CPU_FREQUENCY)
     {
         sampleTimer -= CPU_FREQUENCY;
-        double filtered = filter.filterAudio(mix());
-        std::lock_guard<std::mutex> lock(audioMutex);
-
-        audioBuffer.push_back(static_cast<float>(filtered));
+        pushSample(static_cast<float>(filter.filterAudio(mix())));
     }
 }
 
@@ -304,22 +313,30 @@ void APU::audioCallback(void *userdata, Uint8 *stream, int len)
     float *output = reinterpret_cast<float *>(stream);
     int sampleCount = len / sizeof(float);
 
-    std::lock_guard<std::mutex> lock(apu->audioMutex);
+    size_t r = apu->readIdx.load(std::memory_order_relaxed);
+    size_t w = apu->writeIdx.load(std::memory_order_acquire);
 
     for (int i = 0; i < sampleCount; i++)
     {
-        if (!apu->audioBuffer.empty())
+        if (r != w)
         {
-            output[i] = apu->audioBuffer.front();
-            apu->audioBuffer.erase(apu->audioBuffer.begin());
+            output[i] = apu->ring[r];
+            r = (r + 1) & RING_MASK;
         }
         else
         {
-            output[i] = 0.0f;
+            output[i] = 0.0f; // underrun
         }
     }
-}
 
+    apu->readIdx.store(r, std::memory_order_release);
+}
+size_t APU::fill() const
+{
+    return (writeIdx.load(std::memory_order_acquire) -
+            readIdx.load(std::memory_order_acquire)) &
+           RING_MASK;
+}
 bool APU::initAudio()
 {
     SDL_AudioSpec want{}, have{};

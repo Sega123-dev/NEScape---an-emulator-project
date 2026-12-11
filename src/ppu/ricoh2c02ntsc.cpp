@@ -8,6 +8,7 @@
 #include "../cpu/6502ricoh.hpp"
 #include <SDL2/SDL_image.h>
 #include "../rom_loader/findRom.hpp"
+#include "../apu/apu.hpp"
 #undef main // Important for MinGW/SDL2 on Windows
 
 // FILES NOT COMPILED,SDL WILL NOT WORK UNTIL YOU COMPILE!!!
@@ -836,6 +837,9 @@ void PPU::drawFrame()
             break;
         if (frameTime - elapsed > 0.002)
             SDL_Delay(1); // sleep while there is plenty of time left
+
+        while (bus.apu->fill() > 8192)
+            SDL_Delay(1);
     }
     last = SDL_GetPerformanceCounter();
 }
