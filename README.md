@@ -97,7 +97,7 @@ These are the latest screenshots of emulator running famous NES games.
 2. Go the the **cartridge** folder
 3. Put your ROM inside of the root of the cartridge folder
 4. Double click the nescape.exe 
-5.Enjoy!
+5. Enjoy!
 
 ### 1.0.0+ releases
 
