@@ -56,6 +56,7 @@ target_link_libraries(nescape PRIVATE
 
 if(WIN32)
     target_link_libraries(nescape PRIVATE
+    winmm
         "${CMAKE_CURRENT_SOURCE_DIR}/img/logo.res"
     )
 endif()

@@ -9,8 +9,19 @@
 #include "rom_loader/findROM.hpp"
 #include "controller/config_manager.hpp"
 #include "controller/input_manager.hpp"
+
+#ifdef _WIN32
+#define WIN32_LEAN_AND_MEAN
+#define NOMINMAX
+#include <windows.h>
+#include <mmsystem.h>
+#endif
+
 int main(int argc, char *argv[])
 {
+#ifdef _WIN32
+    timeBeginPeriod(1); // for SDL sync
+#endif
     Bus nes;
     CPU cpu;
     PPU ppu;
@@ -54,7 +65,6 @@ int main(int argc, char *argv[])
     nes.ppu->initMirror();
 
     nes.ppu->initWindow(); // Create SDL window
-    nes.apu->initAudio();  // Create SDL audio object
 
     if (SDL_InitSubSystem(SDL_INIT_AUDIO) != 0)
     {
@@ -78,7 +88,10 @@ int main(int argc, char *argv[])
 
             if (event.type == SDL_QUIT)
             {
-                bus.apu->shutdownAudio();
+                nes.apu->shutdownAudio();
+#ifdef _WIN32
+                timeEndPeriod(1);
+#endif
                 return 0;
             }
         }
