@@ -20,9 +20,7 @@ CMAKE_ADDR2LINE:FILEPATH=C:/msys64/ucrt64/bin/addr2line.exe
 //Path to a program.
 CMAKE_AR:FILEPATH=C:/msys64/ucrt64/bin/ar.exe
 
-//Choose the type of build, options are: None Debug Release RelWithDebInfo
-// MinSizeRel ...
-CMAKE_BUILD_TYPE:STRING=
+CMAKE_BUILD_TYPE:STRING=Release
 
 //CXX compiler
 CMAKE_CXX_COMPILER:FILEPATH=C:/msys64/ucrt64/bin/c++.exe
@@ -275,6 +273,12 @@ JPEG_LIBRARY_DEBUG:FILEPATH=JPEG_LIBRARY_DEBUG-NOTFOUND
 //Path to a library.
 JPEG_LIBRARY_RELEASE:FILEPATH=C:/msys64/ucrt64/lib/libjpeg.dll.a
 
+//Arguments to supply to pkg-config
+PKG_CONFIG_ARGN:STRING=
+
+//pkg-config executable
+PKG_CONFIG_EXECUTABLE:FILEPATH=C:/msys64/ucrt64/bin/pkg-config.exe
+
 //Path to a library.
 PNG_LIBRARY_DEBUG:FILEPATH=PNG_LIBRARY_DEBUG-NOTFOUND
 
@@ -337,6 +341,27 @@ nescape_IS_TOP_LEVEL:STATIC=ON
 
 //Value Computed by CMake
 nescape_SOURCE_DIR:STATIC=C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator
+
+//Path to a library.
+pkgcfg_lib_SDL2_IMAGE_SDL2:FILEPATH=C:/msys64/ucrt64/lib/libSDL2.dll.a
+
+//Path to a library.
+pkgcfg_lib_SDL2_IMAGE_SDL2_image:FILEPATH=C:/msys64/ucrt64/lib/libSDL2_image.dll.a
+
+//Path to a library.
+pkgcfg_lib_SDL2_IMAGE_SDL2main:FILEPATH=C:/msys64/ucrt64/lib/libSDL2main.a
+
+//Path to a library.
+pkgcfg_lib_SDL2_IMAGE_mingw32:FILEPATH=C:/msys64/ucrt64/lib/libmingw32.a
+
+//Path to a library.
+pkgcfg_lib_SDL2_SDL2:FILEPATH=C:/msys64/ucrt64/lib/libSDL2.dll.a
+
+//Path to a library.
+pkgcfg_lib_SDL2_SDL2main:FILEPATH=C:/msys64/ucrt64/lib/libSDL2main.a
+
+//Path to a library.
+pkgcfg_lib_SDL2_mingw32:FILEPATH=C:/msys64/ucrt64/lib/libmingw32.a
 
 //Extra compile options of webp
 webp_COMPILE_OPTIONS:STRING=
@@ -537,6 +562,8 @@ CMAKE_VERBOSE_MAKEFILE-ADVANCED:INTERNAL=1
 FIND_PACKAGE_MESSAGE_DETAILS_JPEG:INTERNAL=[C:/msys64/ucrt64/lib/libjpeg.dll.a][C:/msys64/ucrt64/include][v80()]
 //Details about finding PNG
 FIND_PACKAGE_MESSAGE_DETAILS_PNG:INTERNAL=[C:/msys64/ucrt64/lib/libpng.dll.a][C:/msys64/ucrt64/include][v1.6.53()]
+//Details about finding PkgConfig
+FIND_PACKAGE_MESSAGE_DETAILS_PkgConfig:INTERNAL=[C:/msys64/ucrt64/bin/pkg-config.exe][v2.5.1()]
 //Details about finding TIFF
 FIND_PACKAGE_MESSAGE_DETAILS_TIFF:INTERNAL=[C:/msys64/ucrt64/lib/libtiff.dll.a][C:/msys64/ucrt64/include][ ][v4.7.1()]
 //Details about finding ZLIB
@@ -551,12 +578,86 @@ JPEG_INCLUDE_DIR-ADVANCED:INTERNAL=1
 JPEG_LIBRARY_DEBUG-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: JPEG_LIBRARY_RELEASE
 JPEG_LIBRARY_RELEASE-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: PKG_CONFIG_ARGN
+PKG_CONFIG_ARGN-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: PKG_CONFIG_EXECUTABLE
+PKG_CONFIG_EXECUTABLE-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: PNG_LIBRARY_DEBUG
 PNG_LIBRARY_DEBUG-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: PNG_LIBRARY_RELEASE
 PNG_LIBRARY_RELEASE-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: PNG_PNG_INCLUDE_DIR
 PNG_PNG_INCLUDE_DIR-ADVANCED:INTERNAL=1
+SDL2_CFLAGS:INTERNAL=-IC:/msys64/ucrt64/include;-IC:/msys64/ucrt64/include/SDL2;-Dmain=SDL_main
+SDL2_CFLAGS_I:INTERNAL=
+SDL2_CFLAGS_OTHER:INTERNAL=-Dmain=SDL_main
+SDL2_FOUND:INTERNAL=1
+SDL2_IMAGE_CFLAGS:INTERNAL=-IC:/msys64/ucrt64/include/SDL2;-IC:/msys64/ucrt64/include;-Dmain=SDL_main;-IC:/msys64/ucrt64/include/libpng16;-DHWY_SHARED_DEFINE;-DLIBDEFLATE_DLL;-DAVIF_DLL;-IC:/msys64/ucrt64/include/rav1e;-IC:/msys64/ucrt64/include/svt-av1;-DEB_DLL;-IC:/msys64/ucrt64/include/webp
+SDL2_IMAGE_CFLAGS_I:INTERNAL=
+SDL2_IMAGE_CFLAGS_OTHER:INTERNAL=-Dmain=SDL_main;-DHWY_SHARED_DEFINE;-DLIBDEFLATE_DLL;-DAVIF_DLL;-DEB_DLL
+SDL2_IMAGE_FOUND:INTERNAL=1
+SDL2_IMAGE_INCLUDEDIR:INTERNAL=C:/msys64/ucrt64/include
+SDL2_IMAGE_INCLUDE_DIRS:INTERNAL=C:/msys64/ucrt64/include/SDL2;C:/msys64/ucrt64/include;C:/msys64/ucrt64/include/libpng16;C:/msys64/ucrt64/include/rav1e;C:/msys64/ucrt64/include/svt-av1;C:/msys64/ucrt64/include/webp
+SDL2_IMAGE_LDFLAGS:INTERNAL=-LC:/msys64/ucrt64/lib;-lSDL2_image;-lmingw32;-mwindows;-lSDL2main;-lSDL2
+SDL2_IMAGE_LDFLAGS_OTHER:INTERNAL=-mwindows
+SDL2_IMAGE_LIBDIR:INTERNAL=C:/msys64/ucrt64/lib
+SDL2_IMAGE_LIBRARIES:INTERNAL=SDL2_image;mingw32;SDL2main;SDL2
+SDL2_IMAGE_LIBRARY_DIRS:INTERNAL=C:/msys64/ucrt64/lib
+SDL2_IMAGE_LIBS:INTERNAL=
+SDL2_IMAGE_LIBS_L:INTERNAL=
+SDL2_IMAGE_LIBS_OTHER:INTERNAL=
+SDL2_IMAGE_LIBS_PATHS:INTERNAL=
+SDL2_IMAGE_MODULE_NAME:INTERNAL=SDL2_image
+SDL2_IMAGE_PREFIX:INTERNAL=C:/msys64/ucrt64
+SDL2_IMAGE_SDL2_image_INCLUDEDIR:INTERNAL=
+SDL2_IMAGE_SDL2_image_LIBDIR:INTERNAL=
+SDL2_IMAGE_SDL2_image_PREFIX:INTERNAL=
+SDL2_IMAGE_SDL2_image_VERSION:INTERNAL=
+SDL2_IMAGE_STATIC_CFLAGS:INTERNAL=-IC:/msys64/ucrt64/include/SDL2;-IC:/msys64/ucrt64/include;-Dmain=SDL_main;-IC:/msys64/ucrt64/include/libpng16;-DHWY_SHARED_DEFINE;-DLIBDEFLATE_DLL;-DAVIF_DLL;-IC:/msys64/ucrt64/include/rav1e;-IC:/msys64/ucrt64/include/svt-av1;-DEB_DLL;-IC:/msys64/ucrt64/include/webp;-DJXL_STATIC_DEFINE;-DJXL_CMS_STATIC_DEFINE;-DLZMA_API_STATIC;-DLERC_STATIC;-ULIBDEFLATE_DLL;-UAVIF_DLL;-UEB_DLL
+SDL2_IMAGE_STATIC_CFLAGS_I:INTERNAL=
+SDL2_IMAGE_STATIC_CFLAGS_OTHER:INTERNAL=-Dmain=SDL_main;-DHWY_SHARED_DEFINE;-DLIBDEFLATE_DLL;-DAVIF_DLL;-DEB_DLL;-DJXL_STATIC_DEFINE;-DJXL_CMS_STATIC_DEFINE;-DLZMA_API_STATIC;-DLERC_STATIC;-ULIBDEFLATE_DLL;-UAVIF_DLL;-UEB_DLL
+SDL2_IMAGE_STATIC_INCLUDE_DIRS:INTERNAL=C:/msys64/ucrt64/include/SDL2;C:/msys64/ucrt64/include;C:/msys64/ucrt64/include/libpng16;C:/msys64/ucrt64/include/rav1e;C:/msys64/ucrt64/include/svt-av1;C:/msys64/ucrt64/include/webp
+SDL2_IMAGE_STATIC_LDFLAGS:INTERNAL=-LC:/msys64/ucrt64/lib;-lSDL2_image;-lmingw32;-mwindows;-lSDL2main;-lSDL2;-lm;-lkernel32;-luser32;-lgdi32;-lwinmm;-limm32;-lole32;-loleaut32;-lversion;-luuid;-ladvapi32;-lsetupapi;-lshell32;-ldinput8;-lpng16;-lz;-ljxl;-lm;-lstdc++;-lhwy;-lbrotlienc;-lbrotlidec;-lbrotlicommon;-ljxl_cms;-lm;-lstdc++;-llcms2;-llcms2_fast_float;-lm;-pthread;-ltiff;-ljbig;-lzstd;-llzma;-lLerc;-ljpeg;-ldeflate;-lz;-lavif;-lyuv;-ldav1d;-lrav1e;-lkernel32;-lntdll;-luserenv;-lws2_32;-ldbghelp;-lSvtAv1Enc;-laom;-lwebpdemux;-lwebp;-lsharpyuv
+SDL2_IMAGE_STATIC_LDFLAGS_OTHER:INTERNAL=-mwindows;-pthread
+SDL2_IMAGE_STATIC_LIBDIR:INTERNAL=
+SDL2_IMAGE_STATIC_LIBRARIES:INTERNAL=SDL2_image;mingw32;SDL2main;SDL2;m;kernel32;user32;gdi32;winmm;imm32;ole32;oleaut32;version;uuid;advapi32;setupapi;shell32;dinput8;png16;z;jxl;m;stdc++;hwy;brotlienc;brotlidec;brotlicommon;jxl_cms;m;stdc++;lcms2;lcms2_fast_float;m;tiff;jbig;zstd;lzma;Lerc;jpeg;deflate;z;avif;yuv;dav1d;rav1e;kernel32;ntdll;userenv;ws2_32;dbghelp;SvtAv1Enc;aom;webpdemux;webp;sharpyuv
+SDL2_IMAGE_STATIC_LIBRARY_DIRS:INTERNAL=C:/msys64/ucrt64/lib
+SDL2_IMAGE_STATIC_LIBS:INTERNAL=
+SDL2_IMAGE_STATIC_LIBS_L:INTERNAL=
+SDL2_IMAGE_STATIC_LIBS_OTHER:INTERNAL=
+SDL2_IMAGE_STATIC_LIBS_PATHS:INTERNAL=
+SDL2_IMAGE_VERSION:INTERNAL=2.8.8
+SDL2_INCLUDEDIR:INTERNAL=C:/msys64/ucrt64/include
+SDL2_INCLUDE_DIRS:INTERNAL=C:/msys64/ucrt64/include;C:/msys64/ucrt64/include/SDL2
+SDL2_LDFLAGS:INTERNAL=-LC:/msys64/ucrt64/lib;-lmingw32;-mwindows;-lSDL2main;-lSDL2
+SDL2_LDFLAGS_OTHER:INTERNAL=-mwindows
+SDL2_LIBDIR:INTERNAL=C:/msys64/ucrt64/lib
+SDL2_LIBRARIES:INTERNAL=mingw32;SDL2main;SDL2
+SDL2_LIBRARY_DIRS:INTERNAL=C:/msys64/ucrt64/lib
+SDL2_LIBS:INTERNAL=
+SDL2_LIBS_L:INTERNAL=
+SDL2_LIBS_OTHER:INTERNAL=
+SDL2_LIBS_PATHS:INTERNAL=
+SDL2_MODULE_NAME:INTERNAL=sdl2
+SDL2_PREFIX:INTERNAL=C:/msys64/ucrt64
+SDL2_STATIC_CFLAGS:INTERNAL=-IC:/msys64/ucrt64/include;-IC:/msys64/ucrt64/include/SDL2;-Dmain=SDL_main
+SDL2_STATIC_CFLAGS_I:INTERNAL=
+SDL2_STATIC_CFLAGS_OTHER:INTERNAL=-Dmain=SDL_main
+SDL2_STATIC_INCLUDE_DIRS:INTERNAL=C:/msys64/ucrt64/include;C:/msys64/ucrt64/include/SDL2
+SDL2_STATIC_LDFLAGS:INTERNAL=-LC:/msys64/ucrt64/lib;-lmingw32;-mwindows;-lSDL2main;-lSDL2;-lm;-lkernel32;-luser32;-lgdi32;-lwinmm;-limm32;-lole32;-loleaut32;-lversion;-luuid;-ladvapi32;-lsetupapi;-lshell32;-ldinput8
+SDL2_STATIC_LDFLAGS_OTHER:INTERNAL=-mwindows
+SDL2_STATIC_LIBDIR:INTERNAL=
+SDL2_STATIC_LIBRARIES:INTERNAL=mingw32;SDL2main;SDL2;m;kernel32;user32;gdi32;winmm;imm32;ole32;oleaut32;version;uuid;advapi32;setupapi;shell32;dinput8
+SDL2_STATIC_LIBRARY_DIRS:INTERNAL=C:/msys64/ucrt64/lib
+SDL2_STATIC_LIBS:INTERNAL=
+SDL2_STATIC_LIBS_L:INTERNAL=
+SDL2_STATIC_LIBS_OTHER:INTERNAL=
+SDL2_STATIC_LIBS_PATHS:INTERNAL=
+SDL2_VERSION:INTERNAL=2.32.10
+SDL2_sdl2_INCLUDEDIR:INTERNAL=
+SDL2_sdl2_LIBDIR:INTERNAL=
+SDL2_sdl2_PREFIX:INTERNAL=
+SDL2_sdl2_VERSION:INTERNAL=
 //ADVANCED property for variable: TIFF_INCLUDE_DIR
 TIFF_INCLUDE_DIR-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: TIFF_LIBRARY_DEBUG
@@ -569,4 +670,23 @@ ZLIB_INCLUDE_DIR-ADVANCED:INTERNAL=1
 ZLIB_LIBRARY_DEBUG-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: ZLIB_LIBRARY_RELEASE
 ZLIB_LIBRARY_RELEASE-ADVANCED:INTERNAL=1
+__pkg_config_arguments_SDL2:INTERNAL=REQUIRED;sdl2
+__pkg_config_arguments_SDL2_IMAGE:INTERNAL=REQUIRED;SDL2_image
+__pkg_config_checked_SDL2:INTERNAL=1
+__pkg_config_checked_SDL2_IMAGE:INTERNAL=1
+//ADVANCED property for variable: pkgcfg_lib_SDL2_IMAGE_SDL2
+pkgcfg_lib_SDL2_IMAGE_SDL2-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: pkgcfg_lib_SDL2_IMAGE_SDL2_image
+pkgcfg_lib_SDL2_IMAGE_SDL2_image-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: pkgcfg_lib_SDL2_IMAGE_SDL2main
+pkgcfg_lib_SDL2_IMAGE_SDL2main-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: pkgcfg_lib_SDL2_IMAGE_mingw32
+pkgcfg_lib_SDL2_IMAGE_mingw32-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: pkgcfg_lib_SDL2_SDL2
+pkgcfg_lib_SDL2_SDL2-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: pkgcfg_lib_SDL2_SDL2main
+pkgcfg_lib_SDL2_SDL2main-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: pkgcfg_lib_SDL2_mingw32
+pkgcfg_lib_SDL2_mingw32-ADVANCED:INTERNAL=1
+prefix_result:INTERNAL=C:/msys64/ucrt64/lib
 

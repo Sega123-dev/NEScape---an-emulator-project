@@ -1,6 +1,6 @@
 
 #include "config_manager.hpp"
-#include "../../extern/ini.h"
+#include "../../extern/ini/ini.h"
 
 #include <iostream>
 #include <cstring>

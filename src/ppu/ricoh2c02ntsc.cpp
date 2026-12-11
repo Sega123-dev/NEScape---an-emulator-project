@@ -838,7 +838,7 @@ void PPU::drawFrame()
         if (frameTime - elapsed > 0.002)
             SDL_Delay(1); // sleep while there is plenty of time left
 
-        while (bus.apu->fill() > 8192)
+        while (bus.apu->fill() > 4096)
             SDL_Delay(1);
     }
     last = SDL_GetPerformanceCounter();
