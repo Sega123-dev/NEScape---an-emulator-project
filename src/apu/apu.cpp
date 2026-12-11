@@ -295,12 +295,26 @@ bool APU::pushSample(float s)
 
 void APU::generateSamples()
 {
-    sampleTimer += sampleRate;
+    if (!blip)
+        return;
 
-    if (sampleTimer >= CPU_FREQUENCY)
+    int amp = (int)(mix() * 20000.0);
+    if (amp != lastAmp)
     {
-        sampleTimer -= CPU_FREQUENCY;
-        pushSample(static_cast<float>(filter.filterAudio(mix())));
+        blip_add_delta(blip, clockTime, amp - lastAmp);
+        lastAmp = amp;
+    }
+
+    if (++clockTime >= 29781)
+    {
+        blip_end_frame(blip, clockTime);
+        clockTime = 0;
+
+        short buf[1024];
+        int n;
+        while ((n = blip_read_samples(blip, buf, 1024, 0)) > 0)
+            for (int i = 0; i < n; i++)
+                pushSample(buf[i] / 32768.0f);
     }
 }
 
@@ -354,6 +368,10 @@ bool APU::initAudio()
     if (audioDevice == 0)
         return false;
 
+    blip = blip_new(sampleRate / 5);
+    if (!blip)
+        return false;
+    blip_set_rates(blip, 1789773.0, sampleRate);
     SDL_PauseAudioDevice(audioDevice, 0);
 
     return true;
@@ -365,5 +383,10 @@ void APU::shutdownAudio()
     {
         SDL_CloseAudioDevice(audioDevice);
         audioDevice = 0;
+    }
+    if (blip)
+    {
+        blip_delete(blip);
+        blip = nullptr;
     }
 }

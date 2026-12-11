@@ -9,6 +9,7 @@
 #include <atomic>
 #include <array>
 #include <cstddef>
+#include "../../extern/blip_buf/blip_buf.h"
 
 #pragma once
 using namespace std;
@@ -76,5 +77,7 @@ public:
 
     size_t fill() const;
 
-    std::mutex audioMutex;
+    blip_t *blip = nullptr;
+    int lastAmp = 0;
+    unsigned clockTime = 0;
 };
