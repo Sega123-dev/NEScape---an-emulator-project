@@ -40,3 +40,10 @@
 15	111	8187335118830248	C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/build/CMakeFiles/cmake.verify_globs	e06442754b233ef0
 124	2644	8187335119917534	CMakeFiles/nescape.dir/src/main.cpp.obj	ff611ac3654f6736
 2644	4866	8187335145115747	nescape.exe	2637b664bc95fa2c
+17	118	8187348543763284	C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/build/CMakeFiles/cmake.verify_globs	e06442754b233ef0
+141	3170	8187348545010424	CMakeFiles/nescape.dir/src/bus/bus.cpp.obj	b7141a3d5e24ccfd
+131	3251	8187348544899972	CMakeFiles/nescape.dir/src/apu/apu.cpp.obj	8be87dff101a2fd8
+170	3927	8187348545312798	CMakeFiles/nescape.dir/src/ppu/ricoh2c02ntsc.cpp.obj	6fff961a02dabe84
+161	4143	8187348545202281	CMakeFiles/nescape.dir/src/main.cpp.obj	ff611ac3654f6736
+151	5724	8187348545096694	CMakeFiles/nescape.dir/src/cpu/6502ricoh.cpp.obj	25e6a57172b5d352
+5725	8071	8187348600839602	nescape.exe	2637b664bc95fa2c

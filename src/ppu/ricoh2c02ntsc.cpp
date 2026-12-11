@@ -826,22 +826,28 @@ void PPU::drawFrame()
     SDL_RenderPresent(renderer);
 
     // frame limiter
-    static Uint64 last = SDL_GetPerformanceCounter();
-    const double freq = (double)SDL_GetPerformanceFrequency();
-    const double frameTime = 1.0 / 60.0988; // NTSC freq ~60Hz
-
-    while (true)
+    if (bus.apu->audioDevice != 0)
     {
-        double elapsed = (SDL_GetPerformanceCounter() - last) / freq;
-        if (elapsed >= frameTime)
-            break;
-        if (frameTime - elapsed > 0.002)
-            SDL_Delay(1); // sleep while there is plenty of time left
-
         while (bus.apu->fill() > 4096)
             SDL_Delay(1);
     }
-    last = SDL_GetPerformanceCounter();
+    else
+    {
+
+        static Uint64 last = SDL_GetPerformanceCounter();
+        const double freq = (double)SDL_GetPerformanceFrequency();
+        const double frameTime = 1.0 / 60.0988;
+
+        while (true)
+        {
+            double elapsed = (SDL_GetPerformanceCounter() - last) / freq;
+            if (elapsed >= frameTime)
+                break;
+            if (frameTime - elapsed > 0.002)
+                SDL_Delay(1);
+        }
+        last = SDL_GetPerformanceCounter();
+    }
 }
 void PPU::connectBus(Bus *b)
 {
