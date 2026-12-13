@@ -14,8 +14,6 @@
 #pragma once
 using namespace std;
 
-#include <mutex>
-
 class APU
 {
 public:
@@ -25,14 +23,16 @@ public:
     void shutdownAudio();
 
     static void audioCallback(void *userdata, Uint8 *stream, int len);
+
     static constexpr size_t RING_SIZE = 8192;
     static constexpr size_t RING_MASK = RING_SIZE - 1;
 
-    std::array<float, RING_SIZE> ring{};
-    std::atomic<size_t> readIdx{0};
-    std::atomic<size_t> writeIdx{0};
+    std::atomic<size_t> idxWrite{0};
+    std::atomic<size_t> idxRead{0};
+    std::array<float, RING_SIZE> ringBuffer{};
 
-    bool pushSample(float s);
+    bool
+    isSamplePushed(float s);
     PulseChannel pulse1;
     PulseChannel pulse2;
     TriangleChannel triangle;

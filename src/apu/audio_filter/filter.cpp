@@ -1,6 +1,9 @@
 #include <cstdint>
 #include "filter.hpp"
 
+// FILTER IS DEPRECATED DUE TO USE OF A BLIP_BUF LIB
+// I WILL LET IT BE HERE FOR EDUCATIONAL PURPOSES
+
 double AudioFilter::filterAudio(double input)
 {
     // First high pass

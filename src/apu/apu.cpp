@@ -280,16 +280,19 @@ double APU::mix()
 
 const int CPU_FREQUENCY = 1789773;
 
-bool APU::pushSample(float s)
+bool APU::isSamplePushed(float s)
 {
-    size_t w = writeIdx.load(std::memory_order_relaxed);
-    size_t next = (w + 1) & RING_MASK;
+    size_t wIdx = idxWrite.load(std::memory_order_relaxed);
+    size_t nextIdx = (wIdx + 1) & RING_MASK;
+    size_t rIdx = idxRead.load(std::memory_order_acquire);
 
-    if (next == readIdx.load(std::memory_order_acquire))
-        return false; // full, drop the sample
+    if (nextIdx == rIdx)
+        return false; // full buffer
 
-    ring[w] = s;
-    writeIdx.store(next, std::memory_order_release);
+    ringBuffer[wIdx] = s;
+
+    idxWrite.store(nextIdx, std::memory_order_acquire);
+
     return true;
 }
 
@@ -298,7 +301,8 @@ void APU::generateSamples()
     if (!blip)
         return;
 
-    int amp = (int)(mix() * 20000.0);
+    int amp = (int)(mix() * 20000);
+
     if (amp != lastAmp)
     {
         blip_add_delta(blip, clockTime, amp - lastAmp);
@@ -314,7 +318,7 @@ void APU::generateSamples()
         int n;
         while ((n = blip_read_samples(blip, buf, 1024, 0)) > 0)
             for (int i = 0; i < n; i++)
-                pushSample(buf[i] / 32768.0f);
+                isSamplePushed(buf[i] / 32768.0f);
     }
 }
 
@@ -322,20 +326,20 @@ void APU::generateSamples()
 
 void APU::audioCallback(void *userdata, Uint8 *stream, int len)
 {
-    APU *apu = static_cast<APU *>(userdata);
+    APU *apu = (APU *)(userdata);
 
-    float *output = reinterpret_cast<float *>(stream);
+    float *output = (float *)(stream);
     int sampleCount = len / sizeof(float);
 
-    size_t r = apu->readIdx.load(std::memory_order_relaxed);
-    size_t w = apu->writeIdx.load(std::memory_order_acquire);
+    size_t rIdx = apu->idxRead.load(std::memory_order_relaxed);
+    size_t wIdx = apu->idxWrite.load(std::memory_order_acquire);
 
     for (int i = 0; i < sampleCount; i++)
     {
-        if (r != w)
+        if (rIdx != wIdx)
         {
-            output[i] = apu->ring[r];
-            r = (r + 1) & RING_MASK;
+            output[i] = apu->ringBuffer[rIdx];
+            rIdx = (rIdx + 1) & RING_MASK;
         }
         else
         {
@@ -343,12 +347,12 @@ void APU::audioCallback(void *userdata, Uint8 *stream, int len)
         }
     }
 
-    apu->readIdx.store(r, std::memory_order_release);
+    apu->idxRead.store(rIdx, std::memory_order_release);
 }
 size_t APU::fill() const
 {
-    return (writeIdx.load(std::memory_order_acquire) -
-            readIdx.load(std::memory_order_acquire)) &
+    return (idxWrite.load(std::memory_order_acquire) -
+            idxRead.load(std::memory_order_acquire)) &
            RING_MASK;
 }
 bool APU::initAudio()
