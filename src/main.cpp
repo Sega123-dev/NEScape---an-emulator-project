@@ -10,6 +10,8 @@
 #include "controller/config_manager.hpp"
 #include "controller/input_manager.hpp"
 
+#include "../devkit/utils.hpp"
+
 #ifdef _WIN32
 #define WIN32_LEAN_AND_MEAN
 #define NOMINMAX
@@ -34,7 +36,7 @@ int main(int argc, char *argv[])
 
     if (!configManager.loadConfig("src/config.ini"))
     {
-        std::cerr << "Failed to load config!\n";
+        logs.sendMsg("Config file not found!", FATAL);
         return 1;
     }
     Controller controller1;
@@ -68,7 +70,7 @@ int main(int argc, char *argv[])
 
     if (SDL_InitSubSystem(SDL_INIT_AUDIO) != 0)
     {
-        std::cout << "SDL Audio error: " << SDL_GetError() << '\n';
+        SDL_GetError();
         return -1;
     }
 

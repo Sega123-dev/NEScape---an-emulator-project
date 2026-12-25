@@ -1,63 +1,34 @@
 # ninja log v7
-20	122	8187331928721528	C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/build/CMakeFiles/cmake.verify_globs	e06442754b233ef0
-130	697	8187307024085760	CMakeFiles/nescape.dir/src/apu/noise/noise.cpp.obj	69bafc27ad78d5c4
-142	729	8187307024196322	CMakeFiles/nescape.dir/src/apu/pulse/pulse.cpp.obj	6b9a4af313a98328
-155	987	8187307024343478	CMakeFiles/nescape.dir/src/apu/triangle/triangle.cpp.obj	126446212425a729
-207	849	8187307024850215	CMakeFiles/nescape.dir/src/controller/controller.cpp.obj	b08210f7182208b3
-114	1541	8187307023915085	CMakeFiles/nescape.dir/src/apu/audio_filter/filter.cpp.obj	44d19bcdde8c46db
-855	4777	8187307031534365	CMakeFiles/nescape.dir/src/mappers/AxROM/axrom.cpp.obj	436d6e906d60e367
-1556	5798	8187307038352705	CMakeFiles/nescape.dir/src/mappers/Color_Dreams/color_dreams.cpp.obj	6bb3a431e5c7a410
-133	3202	8187325412641681	CMakeFiles/nescape.dir/src/bus/bus.cpp.obj	b7141a3d5e24ccfd
-121	5863	8187307024000369	CMakeFiles/nescape.dir/src/apu/dmc/dmc.cpp.obj	2f98257af21f50fd
-132	2145	8187328280941622	CMakeFiles/nescape.dir/src/apu/apu.cpp.obj	8be87dff101a2fd8
-191	7734	8187307024699101	CMakeFiles/nescape.dir/src/controller/config_manager.cpp.obj	f83ce22928a4429b
-219	6256	8187307024981350	CMakeFiles/nescape.dir/src/controller/input_manager.cpp.obj	5c8813791c45ca9b
-998	8356	8187307032770888	CMakeFiles/nescape.dir/src/mappers/CNROM/cnrom.cpp.obj	ce569addf7c79680
-145	5649	8187325412757024	CMakeFiles/nescape.dir/src/cpu/6502ricoh.cpp.obj	25e6a57172b5d352
-155	3813	8187325412852550	CMakeFiles/nescape.dir/src/main.cpp.obj	ff611ac3654f6736
-4793	12380	8187307071091700	CMakeFiles/nescape.dir/src/mappers/MMC1/mmc1.cpp.obj	db00a26561989dfb
-7768	13009	8187307100465784	CMakeFiles/nescape.dir/src/rom_loader/findRom.cpp.obj	2850b6ab2d2c6684
-5801	12492	8187307080840974	CMakeFiles/nescape.dir/src/mappers/MMC3/mmc3.cpp.obj	be26a23717ee3936
-6046	12241	8187307083236889	CMakeFiles/nescape.dir/src/mappers/UxROM/uxrom.cpp.obj	aebd533d5d3a8cc5
-5881	13835	8187307081837148	CMakeFiles/nescape.dir/src/mappers/NROM/nrom.cpp.obj	25d3c2753ece9aa1
-6103	14378	8187307083851266	CMakeFiles/nescape.dir/src/mappers/iNES_reader/reader.cpp.obj	bd62d3a2a943a50b
-166	3884	8187325412963301	CMakeFiles/nescape.dir/src/ppu/ricoh2c02ntsc.cpp.obj	6fff961a02dabe84
+9	93	8199375838419068	C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/build/CMakeFiles/cmake.verify_globs	e06442754b233ef0
+133	729	8198515393479448	CMakeFiles/nescape.dir/src/apu/noise/noise.cpp.obj	95070431c7a4879e
+144	795	8198515393623892	CMakeFiles/nescape.dir/src/apu/pulse/pulse.cpp.obj	9b4ed4709277f4
+159	701	8198515393762659	CMakeFiles/nescape.dir/src/apu/triangle/triangle.cpp.obj	b3fd8d4c9dfe92b5
+219	895	8198515394375386	CMakeFiles/nescape.dir/src/controller/controller.cpp.obj	36f353a68f3f0535
+115	1396	8198515393321760	CMakeFiles/nescape.dir/src/apu/audio_filter/filter.cpp.obj	f8e1c440601d45ff
+896	3470	8198515401141592	CMakeFiles/nescape.dir/src/mappers/AxROM/axrom.cpp.obj	9768463ee59ac509
+1615	4418	8198515408323935	CMakeFiles/nescape.dir/src/mappers/Color_Dreams/color_dreams.cpp.obj	ad6f22b627ae10a9
+176	5464	8198515393941581	CMakeFiles/nescape.dir/src/bus/bus.cpp.obj	c6e43b94e3dfb0eb
+125	4465	8198515393422108	CMakeFiles/nescape.dir/src/apu/dmc/dmc.cpp.obj	79069b31fd08181c
+107	4703	8198515393219796	CMakeFiles/nescape.dir/src/apu/apu.cpp.obj	fb4f7ef0ef9ee443
+141	3592	8198540853842496	CMakeFiles/nescape.dir/src/controller/config_manager.cpp.obj	db5d0fdcb6046b52
+702	6703	8198515399200229	CMakeFiles/nescape.dir/src/controller/input_manager.cpp.obj	7ec570264a1f80c4
+141	2010	8198542647546748	CMakeFiles/nescape.dir/src/mappers/CNROM/cnrom.cpp.obj	68585e7b3203543c
+730	12266	8198515399473669	CMakeFiles/nescape.dir/src/cpu/6502ricoh.cpp.obj	718acad91dbd192
+108	2755	8199374797822441	CMakeFiles/nescape.dir/src/main.cpp.obj	af6e35a77b87374b
+3471	9801	8198515426893530	CMakeFiles/nescape.dir/src/mappers/MMC1/mmc1.cpp.obj	ae0f01702c64abb6
+175	1930	8198541560878432	CMakeFiles/nescape.dir/src/rom_loader/findRom.cpp.obj	ffc4cc25a2033eac
+4418	10862	8198515436362844	CMakeFiles/nescape.dir/src/mappers/MMC3/mmc3.cpp.obj	8380b5c7f50426cb
+4705	10806	8198515439229717	CMakeFiles/nescape.dir/src/mappers/UxROM/uxrom.cpp.obj	d3f540417c0f8ac6
+4466	10821	8198515436850010	CMakeFiles/nescape.dir/src/mappers/NROM/nrom.cpp.obj	342e42bcd01a6c34
+119	2494	8199374797932497	CMakeFiles/nescape.dir/src/mappers/iNES_reader/reader.cpp.obj	3fb4ee58debbe0c
+163	3062	8198541560728698	CMakeFiles/nescape.dir/src/ppu/ricoh2c02ntsc.cpp.obj	b3c99f0277f86737
 4887	5748	8174880094711709	CMakeFiles/nescape.dir/extern/ini.c.obj	43ccc6760acbafd4
-2146	4112	8187328301075033	nescape.exe	bb18d25e4fff366d
-146	2226	8187331934175081	build.ninja	ef62b985795201c5
-146	2226	8187331933884652	C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/build/cmake_install.cmake	ef62b985795201c5
-8385	10633	8187307107377557	CMakeFiles/nescape.dir/extern/ini/ini.c.obj	96cdffc801484d46
-8929	10797	8187307112071007	CMakeFiles/nescape.dir/extern/blip_buf/blip_buf.c.obj	f6ddbb36d3402062
-127	655	8187331934175081	build.ninja	ef62b985795201c5
-127	655	8187331934175081	C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/build/cmake_install.cmake	ef62b985795201c5
-5	91	8187331935175846	C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/build/CMakeFiles/cmake.verify_globs	e06442754b233ef0
-9	107	8187332985490651	C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/build/CMakeFiles/cmake.verify_globs	e06442754b233ef0
-120	2529	8187332986586092	CMakeFiles/nescape.dir/src/main.cpp.obj	ff611ac3654f6736
-2531	4505	8187333010697944	nescape.exe	2637b664bc95fa2c
-17	117	8187334761433490	C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/build/CMakeFiles/cmake.verify_globs	e06442754b233ef0
-130	2615	8187334762562984	CMakeFiles/nescape.dir/src/main.cpp.obj	ff611ac3654f6736
-2616	4548	8187334787418992	nescape.exe	2637b664bc95fa2c
-15	111	8187335118830248	C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/build/CMakeFiles/cmake.verify_globs	e06442754b233ef0
-124	2644	8187335119917534	CMakeFiles/nescape.dir/src/main.cpp.obj	ff611ac3654f6736
-2644	4866	8187335145115747	nescape.exe	2637b664bc95fa2c
-17	118	8187348543763284	C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/build/CMakeFiles/cmake.verify_globs	e06442754b233ef0
-141	3170	8187348545010424	CMakeFiles/nescape.dir/src/bus/bus.cpp.obj	b7141a3d5e24ccfd
-131	3251	8187348544899972	CMakeFiles/nescape.dir/src/apu/apu.cpp.obj	8be87dff101a2fd8
-170	3927	8187348545312798	CMakeFiles/nescape.dir/src/ppu/ricoh2c02ntsc.cpp.obj	6fff961a02dabe84
-161	4143	8187348545202281	CMakeFiles/nescape.dir/src/main.cpp.obj	ff611ac3654f6736
-151	5724	8187348545096694	CMakeFiles/nescape.dir/src/cpu/6502ricoh.cpp.obj	25e6a57172b5d352
-5725	8071	8187348600839602	nescape.exe	2637b664bc95fa2c
-36	126	8188641323076999	C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/build/CMakeFiles/cmake.verify_globs	e06442754b233ef0
-148	914	8188641324305969	CMakeFiles/nescape.dir/src/apu/audio_filter/filter.cpp.obj	44d19bcdde8c46db
-138	2703	8188641324202413	CMakeFiles/nescape.dir/src/apu/apu.cpp.obj	8be87dff101a2fd8
-156	2780	8188641324372005	CMakeFiles/nescape.dir/src/bus/bus.cpp.obj	b7141a3d5e24ccfd
-182	3208	8188641324662343	CMakeFiles/nescape.dir/src/ppu/ricoh2c02ntsc.cpp.obj	6fff961a02dabe84
-173	3346	8188641324551817	CMakeFiles/nescape.dir/src/main.cpp.obj	ff611ac3654f6736
-164	4643	8188641324473090	CMakeFiles/nescape.dir/src/cpu/6502ricoh.cpp.obj	25e6a57172b5d352
-4643	6825	8188641369180655	nescape.exe	2637b664bc95fa2c
-15	109	8188642275964338	C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/build/CMakeFiles/cmake.verify_globs	e06442754b233ef0
-12	104	8188642458680714	C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/build/CMakeFiles/cmake.verify_globs	e06442754b233ef0
-16	118	8188643877772987	C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/build/CMakeFiles/cmake.verify_globs	e06442754b233ef0
-129	1791	8188643878814407	CMakeFiles/nescape.dir/src/apu/apu.cpp.obj	8be87dff101a2fd8
-1792	3558	8188643895524390	nescape.exe	2637b664bc95fa2c
-14	109	8188644463300686	C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/build/CMakeFiles/cmake.verify_globs	e06442754b233ef0
+752	2754	8199375845843696	nescape.exe	2db875ccfb1cb797
+140	939	8199377921923190	build.ninja	ef62b985795201c5
+140	939	8199377921683159	C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/build/cmake_install.cmake	ef62b985795201c5
+7246	9109	8198515464646712	CMakeFiles/nescape.dir/extern/ini/ini.c.obj	765d1ccace199089
+8628	9766	8198515478459833	CMakeFiles/nescape.dir/extern/blip_buf/blip_buf.c.obj	5a83ea2a253686f5
+108	751	8199375839404421	CMakeFiles/nescape.dir/devkit/utils.cpp.obj	1e0a00d06558a5cb
+6	90	8199377923741666	C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/build/CMakeFiles/cmake.verify_globs	e06442754b233ef0
+105	1892	8199377924737017	CMakeFiles/nescape.dir/src/bus/bus.cpp.obj	c6e43b94e3dfb0eb
+1893	3683	8199377942615502	nescape.exe	2db875ccfb1cb797

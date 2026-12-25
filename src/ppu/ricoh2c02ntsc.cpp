@@ -8,9 +8,9 @@
 #include "../cpu/6502ricoh.hpp"
 #include <SDL2/SDL_image.h>
 #include "../rom_loader/findRom.hpp"
+#include "../../devkit/utils.hpp"
 #include "../apu/apu.hpp"
 #undef main // Important for MinGW/SDL2 on Windows
-
 // FILES NOT COMPILED,SDL WILL NOT WORK UNTIL YOU COMPILE!!!
 
 PPU::PPU()
@@ -379,7 +379,7 @@ void PPU::write2007(uint8_t data)
 
     if (!bus.mapper)
     {
-        std::cout << "NO MAPPER WRITE 2007" << std::endl;
+        logs.sendMsg("No mapper writes on $2007", WARNING);
     }
     uint16_t addr = v & 0x3FFF;
     if (addr < 0x2000)

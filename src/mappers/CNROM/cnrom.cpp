@@ -3,6 +3,7 @@
 #include <vector>
 #include "cnrom.hpp"
 #include "../../bus/bus.hpp"
+#include "../../../devkit/utils.hpp"
 
 void CNROM::reset()
 {
@@ -59,7 +60,7 @@ uint8_t CNROM::ppuRead(uint16_t addr)
 }
 void CNROM::ppuWrite(uint16_t addr, uint8_t data)
 {
-    std::cout << "No ram writes for CNROM" << std::endl;
+    logs.sendMsg("No CNROM mapper writes!", WARNING);
 }
 Mirror CNROM::getMirror()
 {

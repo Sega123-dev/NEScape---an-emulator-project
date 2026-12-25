@@ -7,6 +7,8 @@
 #include "../AxROM/axrom.hpp"
 #include "../Color_Dreams/color_dreams.hpp"
 
+#include "../../../devkit/utils.hpp"
+
 #include "../../bus/bus.hpp"
 #include "../../ppu/ricoh2c02ntsc.hpp"
 #include <iostream>
@@ -52,7 +54,7 @@ Mapper *dumpROM(const char *filename)
 
     if (rom.fail())
     {
-        std::cerr << "Failed to open ROM\n";
+        logs.sendMsg("Failed to open ROM!", ERROR);
         return nullptr;
     }
 
@@ -60,7 +62,7 @@ Mapper *dumpROM(const char *filename)
 
     if (!rom.read(headerBuffer.data(), 16))
     {
-        std::cerr << "Failed to read header\n";
+        logs.sendMsg("Failed to open Header!", ERROR);
         return nullptr;
     }
 
@@ -70,11 +72,11 @@ Mapper *dumpROM(const char *filename)
         std::cout << (int)header[i] << " ";
     }
     std::cout << std::endl;
-    std::cout << "Header parsed\n";
+    logs.sendMsg("Header parsed!", INFO);
 
     if (!(header[0] == 0x4E && header[1] == 0x45 && header[2] == 0x53 && header[3] == 0x1A))
     {
-        std::cerr << "Invalid NES ROM\n";
+        logs.sendMsg("Invalid NES ROM!", ERROR);
         return nullptr;
     }
 
@@ -100,12 +102,12 @@ Mapper *dumpROM(const char *filename)
 
     if (!rom.read(prgBuffer.data(), prgRomSize))
     {
-        std::cerr << "Failed PRG read\n";
+        logs.sendMsg("Failed PRG read!", ERROR);
         return nullptr;
     }
     if (!rom.read(chrBuffer.data(), chrRomSize))
     {
-        std::cerr << "Failed CHR read\n";
+        logs.sendMsg("Failed CHR read!", ERROR);
         return nullptr;
     }
     rom.read(prgBuffer.data(), prgRomSize);
@@ -114,13 +116,13 @@ Mapper *dumpROM(const char *filename)
     if (chrRomSize == 0)
     {
         CHR_ROM.resize(0x2000, 0);
-        std::cout << "CHR RAM allocated\n";
+        logs.sendMsg("CHR RAM allocated.", INFO);
     }
     else
     {
         rom.read(chrBuffer.data(), chrRomSize);
         CHR_ROM.assign(chrBuffer.begin(), chrBuffer.end());
-        std::cout << "CHR_ROM parsed\n";
+        logs.sendMsg("CHR parsed.", INFO);
     }
 
     rom.close();
@@ -139,7 +141,7 @@ Mapper *dumpROM(const char *filename)
     Mapper *mapper = chooseMapper();
     if (!mapper)
     {
-        std::cerr << "Mapper creation failed\n";
+        logs.sendMsg("Mapper creation failed!", FATAL);
         return nullptr;
     }
     std::cout << "PRG blocks: " << (int)header[4] << "\n";
@@ -154,28 +156,28 @@ Mapper *chooseMapper()
     switch (mapperID)
     {
     case 0:
-        std::cout << "NROM chosen" << std::endl;
+        logs.sendMsg("NROM chosen.", INFO);
         return new NROM(PRG_ROM, CHR_ROM, verticalMirroring);
 
     case 1:
-        std::cout << "MMC1 chosen" << std::endl;
+        logs.sendMsg("MMC1 chosen.", INFO);
         return new MMC1(PRG_ROM, CHR_ROM, fourScreenMirroring, verticalMirroring);
     case 2:
-        std::cout << "UXROM chosen" << std::endl;
+        logs.sendMsg("UXROM chosen.", INFO);
         return new UXROM(PRG_ROM, CHR_ROM, verticalMirroring);
     case 3:
-        std::cout << "CNROM chosen" << std::endl;
+        logs.sendMsg("CNROM chosen.", INFO);
         return new CNROM(PRG_ROM, CHR_ROM);
 
     case 4:
-        std::cout << "MMC3 chosen" << std::endl;
+        logs.sendMsg("MMC3 chosen.", INFO);
         return new MMC3(PRG_ROM, CHR_ROM, verticalMirroring);
 
     case 7:
-        std::cout << "AXROM chosen" << std::endl;
+        logs.sendMsg("AXROM chosen.", INFO);
         return new AXROM(PRG_ROM, CHR_ROM);
     case 11:
-        std::cout << "Color Dreams chosen" << std::endl;
+        logs.sendMsg("Color Dreams chosen.", INFO);
         return new Color_Dreams(PRG_ROM, CHR_ROM);
     default:
         std::cerr << "NEScape does not support mapper " << mapperID << '\n';

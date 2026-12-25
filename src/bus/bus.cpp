@@ -1,5 +1,6 @@
 #include "bus.hpp"
 #include "../apu/apu.hpp"
+#include "../../devkit/utils.hpp"
 void Bus::write(uint16_t addr, uint8_t data)
 {
     openBus = data;
@@ -74,7 +75,7 @@ uint8_t Bus::read(uint16_t addr)
 
     if (!bus.mapper)
     {
-        std::cerr << "NULL MAPPER ACCESS\n";
+        logs.sendMsg("Null mapper access is not allowed!", FATAL);
         return openBus;
     }
 

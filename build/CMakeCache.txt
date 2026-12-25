@@ -273,6 +273,9 @@ JPEG_LIBRARY_DEBUG:FILEPATH=JPEG_LIBRARY_DEBUG-NOTFOUND
 //Path to a library.
 JPEG_LIBRARY_RELEASE:FILEPATH=C:/msys64/ucrt64/lib/libjpeg.dll.a
 
+//Enable NEScape DevKit
+NESCAPE_DEVKIT:BOOL=OFF
+
 //Arguments to supply to pkg-config
 PKG_CONFIG_ARGN:STRING=
 

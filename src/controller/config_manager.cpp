@@ -1,6 +1,7 @@
 
 #include "config_manager.hpp"
 #include "../../extern/ini/ini.h"
+#include "../../devkit/utils.hpp"
 
 #include <iostream>
 #include <cstring>
@@ -34,6 +35,7 @@ static int configHandler(
         if (key == SDLK_UNKNOWN)
         {
             std::cout << "Unknown Player 1 key: " << value << '\n';
+
             return 1;
         }
 
@@ -168,6 +170,6 @@ bool ConfigManager::loadConfig(const std::string &filename)
         return false;
     }
 
-    std::cout << "NEScape configuration loaded successfully!\n";
+    logs.sendMsg("Config loaded successfully!", INFO);
     return true;
 }
