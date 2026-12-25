@@ -34,7 +34,7 @@ static int configHandler(
 
         if (key == SDLK_UNKNOWN)
         {
-            std::cout << "Unknown Player 1 key: " << value << '\n';
+            logs.sendMsgVar("Unknown P1 key: ", ERROR, value);
 
             return 1;
         }
@@ -50,7 +50,7 @@ static int configHandler(
 
         if (key == SDLK_UNKNOWN)
         {
-            std::cout << "Unknown Player 2 key: " << value << '\n';
+            logs.sendMsgVar("Unknown P2 key: ", ERROR, value);
             return 1;
         }
 
@@ -158,15 +158,13 @@ bool ConfigManager::loadConfig(const std::string &filename)
 
     if (result < 0)
     {
-        std::cerr << "Could not open config file: "
-                  << filename << '\n';
+        logs.sendMsgVar("Could not open the config file:  ", FATAL, filename);
         return false;
     }
 
     if (result > 0)
     {
-        std::cerr << "Config parsing failed at line: "
-                  << result << '\n';
+        logs.sendMsgVar("Could not open the config file:  ", FATAL, result);
         return false;
     }
 

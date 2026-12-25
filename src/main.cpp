@@ -76,7 +76,7 @@ int main(int argc, char *argv[])
 
     if (!apu.initAudio())
     {
-        std::cout << SDL_GetError() << '\n';
+        logs.sendMsgVar("SDL error: ", FATAL, SDL_GetError());
         return -1;
     }
 

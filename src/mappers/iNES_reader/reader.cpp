@@ -69,9 +69,7 @@ Mapper *dumpROM(const char *filename)
     for (int i = 0; i < 16; i++)
     {
         header[i] = static_cast<uint8_t>(headerBuffer[i]);
-        std::cout << (int)header[i] << " ";
     }
-    std::cout << std::endl;
     logs.sendMsg("Header parsed!", INFO);
 
     if (!(header[0] == 0x4E && header[1] == 0x45 && header[2] == 0x53 && header[3] == 0x1A))
@@ -96,7 +94,7 @@ Mapper *dumpROM(const char *filename)
     if (trainer)
         rom.seekg(512, std::ios::cur);
 
-    std::cout << "Trainer present: " << trainer << "\n";
+    logs.sendMsgVar("Trainer present: ", INFO, trainer);
     prgBuffer.resize(prgRomSize);
     chrBuffer.resize(chrRomSize);
 
@@ -127,16 +125,11 @@ Mapper *dumpROM(const char *filename)
 
     rom.close();
 
-    std::cout << "Reader PRG size: " << PRG_ROM.size() << "\n";
+    logs.sendMsgVar("Reader PRG Size: ", INFO, PRG_ROM.size());
     std::cout << std::hex;
 
-    std::cout << "Reader CHR size: " << CHR_ROM.size() << "\n";
+    logs.sendMsgVar("Reader CHR Size: ", INFO, CHR_ROM.size());
     std::cout << std::hex;
-
-    for (int i = 0; i < 16; i++)
-    {
-        std::cout << (int)PRG_ROM[PRG_ROM.size() - 16 + i] << " ";
-    }
 
     Mapper *mapper = chooseMapper();
     if (!mapper)
@@ -144,10 +137,9 @@ Mapper *dumpROM(const char *filename)
         logs.sendMsg("Mapper creation failed!", FATAL);
         return nullptr;
     }
-    std::cout << "PRG blocks: " << (int)header[4] << "\n";
-    std::cout << "CHR blocks: " << (int)header[5] << "\n";
-    std::cout << "Mapper: " << (int)mapperID << "\n";
-
+    logs.sendMsgVar("PRG blocks: ", INFO, (int)header[4]);
+    logs.sendMsgVar("CHR blocks: ", INFO, (int)header[5]);
+    logs.sendMsgVar("Mapper: ", INFO, (int)mapperID);
     return mapper;
 }
 
@@ -180,7 +172,7 @@ Mapper *chooseMapper()
         logs.sendMsg("Color Dreams chosen.", INFO);
         return new Color_Dreams(PRG_ROM, CHR_ROM);
     default:
-        std::cerr << "NEScape does not support mapper " << mapperID << '\n';
+        logs.sendMsgVar("NEScape does not support mapper ", INFO, mapperID);
         return nullptr;
     }
 };

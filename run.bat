@@ -18,3 +18,6 @@ if errorlevel 1 (
 )
 
 build\nescape.exe %*
+echo.
+echo NEScape exited with code: %errorlevel%
+pause

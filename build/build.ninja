@@ -51,6 +51,7 @@ build cmake_object_order_depends_target_nescape: phony || .
 
 build CMakeFiles/nescape.dir/devkit/utils.cpp.obj: CXX_COMPILER__nescape_unscanned_Release C$:/Users/User$ PS/OneDrive/Dokumenti/Coding/Github$ projects/NES-Emulator/devkit/utils.cpp || cmake_object_order_depends_target_nescape
   CONFIG = Release
+  DEFINES = -DNESCAPE_DEVKIT
   DEP_FILE = CMakeFiles\nescape.dir\devkit\utils.cpp.obj.d
   FLAGS = -O2 -std=c++20 -Dmain=SDL_main -DHWY_SHARED_DEFINE -DLIBDEFLATE_DLL -DAVIF_DLL -DEB_DLL -DJXL_STATIC_DEFINE -DJXL_CMS_STATIC_DEFINE -DLZMA_API_STATIC -DLERC_STATIC -ULIBDEFLATE_DLL -UAVIF_DLL -UEB_DLL
   INCLUDES = -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/include" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/src" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/extern" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/devkit" -IC:/msys64/ucrt64/include/SDL2 -IC:/msys64/ucrt64/include/libpng16 -IC:/msys64/ucrt64/include/rav1e -IC:/msys64/ucrt64/include/svt-av1 -IC:/msys64/ucrt64/include/webp
@@ -60,6 +61,7 @@ build CMakeFiles/nescape.dir/devkit/utils.cpp.obj: CXX_COMPILER__nescape_unscann
 
 build CMakeFiles/nescape.dir/src/apu/apu.cpp.obj: CXX_COMPILER__nescape_unscanned_Release C$:/Users/User$ PS/OneDrive/Dokumenti/Coding/Github$ projects/NES-Emulator/src/apu/apu.cpp || cmake_object_order_depends_target_nescape
   CONFIG = Release
+  DEFINES = -DNESCAPE_DEVKIT
   DEP_FILE = CMakeFiles\nescape.dir\src\apu\apu.cpp.obj.d
   FLAGS = -O2 -std=c++20 -Dmain=SDL_main -DHWY_SHARED_DEFINE -DLIBDEFLATE_DLL -DAVIF_DLL -DEB_DLL -DJXL_STATIC_DEFINE -DJXL_CMS_STATIC_DEFINE -DLZMA_API_STATIC -DLERC_STATIC -ULIBDEFLATE_DLL -UAVIF_DLL -UEB_DLL
   INCLUDES = -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/include" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/src" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/extern" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/devkit" -IC:/msys64/ucrt64/include/SDL2 -IC:/msys64/ucrt64/include/libpng16 -IC:/msys64/ucrt64/include/rav1e -IC:/msys64/ucrt64/include/svt-av1 -IC:/msys64/ucrt64/include/webp
@@ -69,6 +71,7 @@ build CMakeFiles/nescape.dir/src/apu/apu.cpp.obj: CXX_COMPILER__nescape_unscanne
 
 build CMakeFiles/nescape.dir/src/apu/audio_filter/filter.cpp.obj: CXX_COMPILER__nescape_unscanned_Release C$:/Users/User$ PS/OneDrive/Dokumenti/Coding/Github$ projects/NES-Emulator/src/apu/audio_filter/filter.cpp || cmake_object_order_depends_target_nescape
   CONFIG = Release
+  DEFINES = -DNESCAPE_DEVKIT
   DEP_FILE = CMakeFiles\nescape.dir\src\apu\audio_filter\filter.cpp.obj.d
   FLAGS = -O2 -std=c++20 -Dmain=SDL_main -DHWY_SHARED_DEFINE -DLIBDEFLATE_DLL -DAVIF_DLL -DEB_DLL -DJXL_STATIC_DEFINE -DJXL_CMS_STATIC_DEFINE -DLZMA_API_STATIC -DLERC_STATIC -ULIBDEFLATE_DLL -UAVIF_DLL -UEB_DLL
   INCLUDES = -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/include" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/src" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/extern" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/devkit" -IC:/msys64/ucrt64/include/SDL2 -IC:/msys64/ucrt64/include/libpng16 -IC:/msys64/ucrt64/include/rav1e -IC:/msys64/ucrt64/include/svt-av1 -IC:/msys64/ucrt64/include/webp
@@ -78,6 +81,7 @@ build CMakeFiles/nescape.dir/src/apu/audio_filter/filter.cpp.obj: CXX_COMPILER__
 
 build CMakeFiles/nescape.dir/src/apu/dmc/dmc.cpp.obj: CXX_COMPILER__nescape_unscanned_Release C$:/Users/User$ PS/OneDrive/Dokumenti/Coding/Github$ projects/NES-Emulator/src/apu/dmc/dmc.cpp || cmake_object_order_depends_target_nescape
   CONFIG = Release
+  DEFINES = -DNESCAPE_DEVKIT
   DEP_FILE = CMakeFiles\nescape.dir\src\apu\dmc\dmc.cpp.obj.d
   FLAGS = -O2 -std=c++20 -Dmain=SDL_main -DHWY_SHARED_DEFINE -DLIBDEFLATE_DLL -DAVIF_DLL -DEB_DLL -DJXL_STATIC_DEFINE -DJXL_CMS_STATIC_DEFINE -DLZMA_API_STATIC -DLERC_STATIC -ULIBDEFLATE_DLL -UAVIF_DLL -UEB_DLL
   INCLUDES = -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/include" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/src" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/extern" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/devkit" -IC:/msys64/ucrt64/include/SDL2 -IC:/msys64/ucrt64/include/libpng16 -IC:/msys64/ucrt64/include/rav1e -IC:/msys64/ucrt64/include/svt-av1 -IC:/msys64/ucrt64/include/webp
@@ -87,6 +91,7 @@ build CMakeFiles/nescape.dir/src/apu/dmc/dmc.cpp.obj: CXX_COMPILER__nescape_unsc
 
 build CMakeFiles/nescape.dir/src/apu/noise/noise.cpp.obj: CXX_COMPILER__nescape_unscanned_Release C$:/Users/User$ PS/OneDrive/Dokumenti/Coding/Github$ projects/NES-Emulator/src/apu/noise/noise.cpp || cmake_object_order_depends_target_nescape
   CONFIG = Release
+  DEFINES = -DNESCAPE_DEVKIT
   DEP_FILE = CMakeFiles\nescape.dir\src\apu\noise\noise.cpp.obj.d
   FLAGS = -O2 -std=c++20 -Dmain=SDL_main -DHWY_SHARED_DEFINE -DLIBDEFLATE_DLL -DAVIF_DLL -DEB_DLL -DJXL_STATIC_DEFINE -DJXL_CMS_STATIC_DEFINE -DLZMA_API_STATIC -DLERC_STATIC -ULIBDEFLATE_DLL -UAVIF_DLL -UEB_DLL
   INCLUDES = -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/include" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/src" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/extern" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/devkit" -IC:/msys64/ucrt64/include/SDL2 -IC:/msys64/ucrt64/include/libpng16 -IC:/msys64/ucrt64/include/rav1e -IC:/msys64/ucrt64/include/svt-av1 -IC:/msys64/ucrt64/include/webp
@@ -96,6 +101,7 @@ build CMakeFiles/nescape.dir/src/apu/noise/noise.cpp.obj: CXX_COMPILER__nescape_
 
 build CMakeFiles/nescape.dir/src/apu/pulse/pulse.cpp.obj: CXX_COMPILER__nescape_unscanned_Release C$:/Users/User$ PS/OneDrive/Dokumenti/Coding/Github$ projects/NES-Emulator/src/apu/pulse/pulse.cpp || cmake_object_order_depends_target_nescape
   CONFIG = Release
+  DEFINES = -DNESCAPE_DEVKIT
   DEP_FILE = CMakeFiles\nescape.dir\src\apu\pulse\pulse.cpp.obj.d
   FLAGS = -O2 -std=c++20 -Dmain=SDL_main -DHWY_SHARED_DEFINE -DLIBDEFLATE_DLL -DAVIF_DLL -DEB_DLL -DJXL_STATIC_DEFINE -DJXL_CMS_STATIC_DEFINE -DLZMA_API_STATIC -DLERC_STATIC -ULIBDEFLATE_DLL -UAVIF_DLL -UEB_DLL
   INCLUDES = -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/include" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/src" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/extern" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/devkit" -IC:/msys64/ucrt64/include/SDL2 -IC:/msys64/ucrt64/include/libpng16 -IC:/msys64/ucrt64/include/rav1e -IC:/msys64/ucrt64/include/svt-av1 -IC:/msys64/ucrt64/include/webp
@@ -105,6 +111,7 @@ build CMakeFiles/nescape.dir/src/apu/pulse/pulse.cpp.obj: CXX_COMPILER__nescape_
 
 build CMakeFiles/nescape.dir/src/apu/triangle/triangle.cpp.obj: CXX_COMPILER__nescape_unscanned_Release C$:/Users/User$ PS/OneDrive/Dokumenti/Coding/Github$ projects/NES-Emulator/src/apu/triangle/triangle.cpp || cmake_object_order_depends_target_nescape
   CONFIG = Release
+  DEFINES = -DNESCAPE_DEVKIT
   DEP_FILE = CMakeFiles\nescape.dir\src\apu\triangle\triangle.cpp.obj.d
   FLAGS = -O2 -std=c++20 -Dmain=SDL_main -DHWY_SHARED_DEFINE -DLIBDEFLATE_DLL -DAVIF_DLL -DEB_DLL -DJXL_STATIC_DEFINE -DJXL_CMS_STATIC_DEFINE -DLZMA_API_STATIC -DLERC_STATIC -ULIBDEFLATE_DLL -UAVIF_DLL -UEB_DLL
   INCLUDES = -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/include" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/src" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/extern" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/devkit" -IC:/msys64/ucrt64/include/SDL2 -IC:/msys64/ucrt64/include/libpng16 -IC:/msys64/ucrt64/include/rav1e -IC:/msys64/ucrt64/include/svt-av1 -IC:/msys64/ucrt64/include/webp
@@ -114,6 +121,7 @@ build CMakeFiles/nescape.dir/src/apu/triangle/triangle.cpp.obj: CXX_COMPILER__ne
 
 build CMakeFiles/nescape.dir/src/bus/bus.cpp.obj: CXX_COMPILER__nescape_unscanned_Release C$:/Users/User$ PS/OneDrive/Dokumenti/Coding/Github$ projects/NES-Emulator/src/bus/bus.cpp || cmake_object_order_depends_target_nescape
   CONFIG = Release
+  DEFINES = -DNESCAPE_DEVKIT
   DEP_FILE = CMakeFiles\nescape.dir\src\bus\bus.cpp.obj.d
   FLAGS = -O2 -std=c++20 -Dmain=SDL_main -DHWY_SHARED_DEFINE -DLIBDEFLATE_DLL -DAVIF_DLL -DEB_DLL -DJXL_STATIC_DEFINE -DJXL_CMS_STATIC_DEFINE -DLZMA_API_STATIC -DLERC_STATIC -ULIBDEFLATE_DLL -UAVIF_DLL -UEB_DLL
   INCLUDES = -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/include" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/src" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/extern" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/devkit" -IC:/msys64/ucrt64/include/SDL2 -IC:/msys64/ucrt64/include/libpng16 -IC:/msys64/ucrt64/include/rav1e -IC:/msys64/ucrt64/include/svt-av1 -IC:/msys64/ucrt64/include/webp
@@ -123,6 +131,7 @@ build CMakeFiles/nescape.dir/src/bus/bus.cpp.obj: CXX_COMPILER__nescape_unscanne
 
 build CMakeFiles/nescape.dir/src/controller/config_manager.cpp.obj: CXX_COMPILER__nescape_unscanned_Release C$:/Users/User$ PS/OneDrive/Dokumenti/Coding/Github$ projects/NES-Emulator/src/controller/config_manager.cpp || cmake_object_order_depends_target_nescape
   CONFIG = Release
+  DEFINES = -DNESCAPE_DEVKIT
   DEP_FILE = CMakeFiles\nescape.dir\src\controller\config_manager.cpp.obj.d
   FLAGS = -O2 -std=c++20 -Dmain=SDL_main -DHWY_SHARED_DEFINE -DLIBDEFLATE_DLL -DAVIF_DLL -DEB_DLL -DJXL_STATIC_DEFINE -DJXL_CMS_STATIC_DEFINE -DLZMA_API_STATIC -DLERC_STATIC -ULIBDEFLATE_DLL -UAVIF_DLL -UEB_DLL
   INCLUDES = -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/include" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/src" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/extern" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/devkit" -IC:/msys64/ucrt64/include/SDL2 -IC:/msys64/ucrt64/include/libpng16 -IC:/msys64/ucrt64/include/rav1e -IC:/msys64/ucrt64/include/svt-av1 -IC:/msys64/ucrt64/include/webp
@@ -132,6 +141,7 @@ build CMakeFiles/nescape.dir/src/controller/config_manager.cpp.obj: CXX_COMPILER
 
 build CMakeFiles/nescape.dir/src/controller/controller.cpp.obj: CXX_COMPILER__nescape_unscanned_Release C$:/Users/User$ PS/OneDrive/Dokumenti/Coding/Github$ projects/NES-Emulator/src/controller/controller.cpp || cmake_object_order_depends_target_nescape
   CONFIG = Release
+  DEFINES = -DNESCAPE_DEVKIT
   DEP_FILE = CMakeFiles\nescape.dir\src\controller\controller.cpp.obj.d
   FLAGS = -O2 -std=c++20 -Dmain=SDL_main -DHWY_SHARED_DEFINE -DLIBDEFLATE_DLL -DAVIF_DLL -DEB_DLL -DJXL_STATIC_DEFINE -DJXL_CMS_STATIC_DEFINE -DLZMA_API_STATIC -DLERC_STATIC -ULIBDEFLATE_DLL -UAVIF_DLL -UEB_DLL
   INCLUDES = -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/include" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/src" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/extern" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/devkit" -IC:/msys64/ucrt64/include/SDL2 -IC:/msys64/ucrt64/include/libpng16 -IC:/msys64/ucrt64/include/rav1e -IC:/msys64/ucrt64/include/svt-av1 -IC:/msys64/ucrt64/include/webp
@@ -141,6 +151,7 @@ build CMakeFiles/nescape.dir/src/controller/controller.cpp.obj: CXX_COMPILER__ne
 
 build CMakeFiles/nescape.dir/src/controller/input_manager.cpp.obj: CXX_COMPILER__nescape_unscanned_Release C$:/Users/User$ PS/OneDrive/Dokumenti/Coding/Github$ projects/NES-Emulator/src/controller/input_manager.cpp || cmake_object_order_depends_target_nescape
   CONFIG = Release
+  DEFINES = -DNESCAPE_DEVKIT
   DEP_FILE = CMakeFiles\nescape.dir\src\controller\input_manager.cpp.obj.d
   FLAGS = -O2 -std=c++20 -Dmain=SDL_main -DHWY_SHARED_DEFINE -DLIBDEFLATE_DLL -DAVIF_DLL -DEB_DLL -DJXL_STATIC_DEFINE -DJXL_CMS_STATIC_DEFINE -DLZMA_API_STATIC -DLERC_STATIC -ULIBDEFLATE_DLL -UAVIF_DLL -UEB_DLL
   INCLUDES = -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/include" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/src" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/extern" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/devkit" -IC:/msys64/ucrt64/include/SDL2 -IC:/msys64/ucrt64/include/libpng16 -IC:/msys64/ucrt64/include/rav1e -IC:/msys64/ucrt64/include/svt-av1 -IC:/msys64/ucrt64/include/webp
@@ -150,6 +161,7 @@ build CMakeFiles/nescape.dir/src/controller/input_manager.cpp.obj: CXX_COMPILER_
 
 build CMakeFiles/nescape.dir/src/cpu/6502ricoh.cpp.obj: CXX_COMPILER__nescape_unscanned_Release C$:/Users/User$ PS/OneDrive/Dokumenti/Coding/Github$ projects/NES-Emulator/src/cpu/6502ricoh.cpp || cmake_object_order_depends_target_nescape
   CONFIG = Release
+  DEFINES = -DNESCAPE_DEVKIT
   DEP_FILE = CMakeFiles\nescape.dir\src\cpu\6502ricoh.cpp.obj.d
   FLAGS = -O2 -std=c++20 -Dmain=SDL_main -DHWY_SHARED_DEFINE -DLIBDEFLATE_DLL -DAVIF_DLL -DEB_DLL -DJXL_STATIC_DEFINE -DJXL_CMS_STATIC_DEFINE -DLZMA_API_STATIC -DLERC_STATIC -ULIBDEFLATE_DLL -UAVIF_DLL -UEB_DLL
   INCLUDES = -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/include" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/src" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/extern" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/devkit" -IC:/msys64/ucrt64/include/SDL2 -IC:/msys64/ucrt64/include/libpng16 -IC:/msys64/ucrt64/include/rav1e -IC:/msys64/ucrt64/include/svt-av1 -IC:/msys64/ucrt64/include/webp
@@ -159,6 +171,7 @@ build CMakeFiles/nescape.dir/src/cpu/6502ricoh.cpp.obj: CXX_COMPILER__nescape_un
 
 build CMakeFiles/nescape.dir/src/main.cpp.obj: CXX_COMPILER__nescape_unscanned_Release C$:/Users/User$ PS/OneDrive/Dokumenti/Coding/Github$ projects/NES-Emulator/src/main.cpp || cmake_object_order_depends_target_nescape
   CONFIG = Release
+  DEFINES = -DNESCAPE_DEVKIT
   DEP_FILE = CMakeFiles\nescape.dir\src\main.cpp.obj.d
   FLAGS = -O2 -std=c++20 -Dmain=SDL_main -DHWY_SHARED_DEFINE -DLIBDEFLATE_DLL -DAVIF_DLL -DEB_DLL -DJXL_STATIC_DEFINE -DJXL_CMS_STATIC_DEFINE -DLZMA_API_STATIC -DLERC_STATIC -ULIBDEFLATE_DLL -UAVIF_DLL -UEB_DLL
   INCLUDES = -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/include" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/src" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/extern" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/devkit" -IC:/msys64/ucrt64/include/SDL2 -IC:/msys64/ucrt64/include/libpng16 -IC:/msys64/ucrt64/include/rav1e -IC:/msys64/ucrt64/include/svt-av1 -IC:/msys64/ucrt64/include/webp
@@ -168,6 +181,7 @@ build CMakeFiles/nescape.dir/src/main.cpp.obj: CXX_COMPILER__nescape_unscanned_R
 
 build CMakeFiles/nescape.dir/src/mappers/AxROM/axrom.cpp.obj: CXX_COMPILER__nescape_unscanned_Release C$:/Users/User$ PS/OneDrive/Dokumenti/Coding/Github$ projects/NES-Emulator/src/mappers/AxROM/axrom.cpp || cmake_object_order_depends_target_nescape
   CONFIG = Release
+  DEFINES = -DNESCAPE_DEVKIT
   DEP_FILE = CMakeFiles\nescape.dir\src\mappers\AxROM\axrom.cpp.obj.d
   FLAGS = -O2 -std=c++20 -Dmain=SDL_main -DHWY_SHARED_DEFINE -DLIBDEFLATE_DLL -DAVIF_DLL -DEB_DLL -DJXL_STATIC_DEFINE -DJXL_CMS_STATIC_DEFINE -DLZMA_API_STATIC -DLERC_STATIC -ULIBDEFLATE_DLL -UAVIF_DLL -UEB_DLL
   INCLUDES = -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/include" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/src" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/extern" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/devkit" -IC:/msys64/ucrt64/include/SDL2 -IC:/msys64/ucrt64/include/libpng16 -IC:/msys64/ucrt64/include/rav1e -IC:/msys64/ucrt64/include/svt-av1 -IC:/msys64/ucrt64/include/webp
@@ -177,6 +191,7 @@ build CMakeFiles/nescape.dir/src/mappers/AxROM/axrom.cpp.obj: CXX_COMPILER__nesc
 
 build CMakeFiles/nescape.dir/src/mappers/CNROM/cnrom.cpp.obj: CXX_COMPILER__nescape_unscanned_Release C$:/Users/User$ PS/OneDrive/Dokumenti/Coding/Github$ projects/NES-Emulator/src/mappers/CNROM/cnrom.cpp || cmake_object_order_depends_target_nescape
   CONFIG = Release
+  DEFINES = -DNESCAPE_DEVKIT
   DEP_FILE = CMakeFiles\nescape.dir\src\mappers\CNROM\cnrom.cpp.obj.d
   FLAGS = -O2 -std=c++20 -Dmain=SDL_main -DHWY_SHARED_DEFINE -DLIBDEFLATE_DLL -DAVIF_DLL -DEB_DLL -DJXL_STATIC_DEFINE -DJXL_CMS_STATIC_DEFINE -DLZMA_API_STATIC -DLERC_STATIC -ULIBDEFLATE_DLL -UAVIF_DLL -UEB_DLL
   INCLUDES = -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/include" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/src" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/extern" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/devkit" -IC:/msys64/ucrt64/include/SDL2 -IC:/msys64/ucrt64/include/libpng16 -IC:/msys64/ucrt64/include/rav1e -IC:/msys64/ucrt64/include/svt-av1 -IC:/msys64/ucrt64/include/webp
@@ -186,6 +201,7 @@ build CMakeFiles/nescape.dir/src/mappers/CNROM/cnrom.cpp.obj: CXX_COMPILER__nesc
 
 build CMakeFiles/nescape.dir/src/mappers/Color_Dreams/color_dreams.cpp.obj: CXX_COMPILER__nescape_unscanned_Release C$:/Users/User$ PS/OneDrive/Dokumenti/Coding/Github$ projects/NES-Emulator/src/mappers/Color_Dreams/color_dreams.cpp || cmake_object_order_depends_target_nescape
   CONFIG = Release
+  DEFINES = -DNESCAPE_DEVKIT
   DEP_FILE = CMakeFiles\nescape.dir\src\mappers\Color_Dreams\color_dreams.cpp.obj.d
   FLAGS = -O2 -std=c++20 -Dmain=SDL_main -DHWY_SHARED_DEFINE -DLIBDEFLATE_DLL -DAVIF_DLL -DEB_DLL -DJXL_STATIC_DEFINE -DJXL_CMS_STATIC_DEFINE -DLZMA_API_STATIC -DLERC_STATIC -ULIBDEFLATE_DLL -UAVIF_DLL -UEB_DLL
   INCLUDES = -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/include" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/src" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/extern" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/devkit" -IC:/msys64/ucrt64/include/SDL2 -IC:/msys64/ucrt64/include/libpng16 -IC:/msys64/ucrt64/include/rav1e -IC:/msys64/ucrt64/include/svt-av1 -IC:/msys64/ucrt64/include/webp
@@ -195,6 +211,7 @@ build CMakeFiles/nescape.dir/src/mappers/Color_Dreams/color_dreams.cpp.obj: CXX_
 
 build CMakeFiles/nescape.dir/src/mappers/MMC1/mmc1.cpp.obj: CXX_COMPILER__nescape_unscanned_Release C$:/Users/User$ PS/OneDrive/Dokumenti/Coding/Github$ projects/NES-Emulator/src/mappers/MMC1/mmc1.cpp || cmake_object_order_depends_target_nescape
   CONFIG = Release
+  DEFINES = -DNESCAPE_DEVKIT
   DEP_FILE = CMakeFiles\nescape.dir\src\mappers\MMC1\mmc1.cpp.obj.d
   FLAGS = -O2 -std=c++20 -Dmain=SDL_main -DHWY_SHARED_DEFINE -DLIBDEFLATE_DLL -DAVIF_DLL -DEB_DLL -DJXL_STATIC_DEFINE -DJXL_CMS_STATIC_DEFINE -DLZMA_API_STATIC -DLERC_STATIC -ULIBDEFLATE_DLL -UAVIF_DLL -UEB_DLL
   INCLUDES = -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/include" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/src" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/extern" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/devkit" -IC:/msys64/ucrt64/include/SDL2 -IC:/msys64/ucrt64/include/libpng16 -IC:/msys64/ucrt64/include/rav1e -IC:/msys64/ucrt64/include/svt-av1 -IC:/msys64/ucrt64/include/webp
@@ -204,6 +221,7 @@ build CMakeFiles/nescape.dir/src/mappers/MMC1/mmc1.cpp.obj: CXX_COMPILER__nescap
 
 build CMakeFiles/nescape.dir/src/mappers/MMC3/mmc3.cpp.obj: CXX_COMPILER__nescape_unscanned_Release C$:/Users/User$ PS/OneDrive/Dokumenti/Coding/Github$ projects/NES-Emulator/src/mappers/MMC3/mmc3.cpp || cmake_object_order_depends_target_nescape
   CONFIG = Release
+  DEFINES = -DNESCAPE_DEVKIT
   DEP_FILE = CMakeFiles\nescape.dir\src\mappers\MMC3\mmc3.cpp.obj.d
   FLAGS = -O2 -std=c++20 -Dmain=SDL_main -DHWY_SHARED_DEFINE -DLIBDEFLATE_DLL -DAVIF_DLL -DEB_DLL -DJXL_STATIC_DEFINE -DJXL_CMS_STATIC_DEFINE -DLZMA_API_STATIC -DLERC_STATIC -ULIBDEFLATE_DLL -UAVIF_DLL -UEB_DLL
   INCLUDES = -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/include" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/src" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/extern" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/devkit" -IC:/msys64/ucrt64/include/SDL2 -IC:/msys64/ucrt64/include/libpng16 -IC:/msys64/ucrt64/include/rav1e -IC:/msys64/ucrt64/include/svt-av1 -IC:/msys64/ucrt64/include/webp
@@ -213,6 +231,7 @@ build CMakeFiles/nescape.dir/src/mappers/MMC3/mmc3.cpp.obj: CXX_COMPILER__nescap
 
 build CMakeFiles/nescape.dir/src/mappers/NROM/nrom.cpp.obj: CXX_COMPILER__nescape_unscanned_Release C$:/Users/User$ PS/OneDrive/Dokumenti/Coding/Github$ projects/NES-Emulator/src/mappers/NROM/nrom.cpp || cmake_object_order_depends_target_nescape
   CONFIG = Release
+  DEFINES = -DNESCAPE_DEVKIT
   DEP_FILE = CMakeFiles\nescape.dir\src\mappers\NROM\nrom.cpp.obj.d
   FLAGS = -O2 -std=c++20 -Dmain=SDL_main -DHWY_SHARED_DEFINE -DLIBDEFLATE_DLL -DAVIF_DLL -DEB_DLL -DJXL_STATIC_DEFINE -DJXL_CMS_STATIC_DEFINE -DLZMA_API_STATIC -DLERC_STATIC -ULIBDEFLATE_DLL -UAVIF_DLL -UEB_DLL
   INCLUDES = -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/include" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/src" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/extern" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/devkit" -IC:/msys64/ucrt64/include/SDL2 -IC:/msys64/ucrt64/include/libpng16 -IC:/msys64/ucrt64/include/rav1e -IC:/msys64/ucrt64/include/svt-av1 -IC:/msys64/ucrt64/include/webp
@@ -222,6 +241,7 @@ build CMakeFiles/nescape.dir/src/mappers/NROM/nrom.cpp.obj: CXX_COMPILER__nescap
 
 build CMakeFiles/nescape.dir/src/mappers/UxROM/uxrom.cpp.obj: CXX_COMPILER__nescape_unscanned_Release C$:/Users/User$ PS/OneDrive/Dokumenti/Coding/Github$ projects/NES-Emulator/src/mappers/UxROM/uxrom.cpp || cmake_object_order_depends_target_nescape
   CONFIG = Release
+  DEFINES = -DNESCAPE_DEVKIT
   DEP_FILE = CMakeFiles\nescape.dir\src\mappers\UxROM\uxrom.cpp.obj.d
   FLAGS = -O2 -std=c++20 -Dmain=SDL_main -DHWY_SHARED_DEFINE -DLIBDEFLATE_DLL -DAVIF_DLL -DEB_DLL -DJXL_STATIC_DEFINE -DJXL_CMS_STATIC_DEFINE -DLZMA_API_STATIC -DLERC_STATIC -ULIBDEFLATE_DLL -UAVIF_DLL -UEB_DLL
   INCLUDES = -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/include" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/src" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/extern" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/devkit" -IC:/msys64/ucrt64/include/SDL2 -IC:/msys64/ucrt64/include/libpng16 -IC:/msys64/ucrt64/include/rav1e -IC:/msys64/ucrt64/include/svt-av1 -IC:/msys64/ucrt64/include/webp
@@ -231,6 +251,7 @@ build CMakeFiles/nescape.dir/src/mappers/UxROM/uxrom.cpp.obj: CXX_COMPILER__nesc
 
 build CMakeFiles/nescape.dir/src/mappers/iNES_reader/reader.cpp.obj: CXX_COMPILER__nescape_unscanned_Release C$:/Users/User$ PS/OneDrive/Dokumenti/Coding/Github$ projects/NES-Emulator/src/mappers/iNES_reader/reader.cpp || cmake_object_order_depends_target_nescape
   CONFIG = Release
+  DEFINES = -DNESCAPE_DEVKIT
   DEP_FILE = CMakeFiles\nescape.dir\src\mappers\iNES_reader\reader.cpp.obj.d
   FLAGS = -O2 -std=c++20 -Dmain=SDL_main -DHWY_SHARED_DEFINE -DLIBDEFLATE_DLL -DAVIF_DLL -DEB_DLL -DJXL_STATIC_DEFINE -DJXL_CMS_STATIC_DEFINE -DLZMA_API_STATIC -DLERC_STATIC -ULIBDEFLATE_DLL -UAVIF_DLL -UEB_DLL
   INCLUDES = -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/include" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/src" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/extern" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/devkit" -IC:/msys64/ucrt64/include/SDL2 -IC:/msys64/ucrt64/include/libpng16 -IC:/msys64/ucrt64/include/rav1e -IC:/msys64/ucrt64/include/svt-av1 -IC:/msys64/ucrt64/include/webp
@@ -240,6 +261,7 @@ build CMakeFiles/nescape.dir/src/mappers/iNES_reader/reader.cpp.obj: CXX_COMPILE
 
 build CMakeFiles/nescape.dir/src/ppu/ricoh2c02ntsc.cpp.obj: CXX_COMPILER__nescape_unscanned_Release C$:/Users/User$ PS/OneDrive/Dokumenti/Coding/Github$ projects/NES-Emulator/src/ppu/ricoh2c02ntsc.cpp || cmake_object_order_depends_target_nescape
   CONFIG = Release
+  DEFINES = -DNESCAPE_DEVKIT
   DEP_FILE = CMakeFiles\nescape.dir\src\ppu\ricoh2c02ntsc.cpp.obj.d
   FLAGS = -O2 -std=c++20 -Dmain=SDL_main -DHWY_SHARED_DEFINE -DLIBDEFLATE_DLL -DAVIF_DLL -DEB_DLL -DJXL_STATIC_DEFINE -DJXL_CMS_STATIC_DEFINE -DLZMA_API_STATIC -DLERC_STATIC -ULIBDEFLATE_DLL -UAVIF_DLL -UEB_DLL
   INCLUDES = -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/include" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/src" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/extern" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/devkit" -IC:/msys64/ucrt64/include/SDL2 -IC:/msys64/ucrt64/include/libpng16 -IC:/msys64/ucrt64/include/rav1e -IC:/msys64/ucrt64/include/svt-av1 -IC:/msys64/ucrt64/include/webp
@@ -249,6 +271,7 @@ build CMakeFiles/nescape.dir/src/ppu/ricoh2c02ntsc.cpp.obj: CXX_COMPILER__nescap
 
 build CMakeFiles/nescape.dir/src/rom_loader/findRom.cpp.obj: CXX_COMPILER__nescape_unscanned_Release C$:/Users/User$ PS/OneDrive/Dokumenti/Coding/Github$ projects/NES-Emulator/src/rom_loader/findRom.cpp || cmake_object_order_depends_target_nescape
   CONFIG = Release
+  DEFINES = -DNESCAPE_DEVKIT
   DEP_FILE = CMakeFiles\nescape.dir\src\rom_loader\findRom.cpp.obj.d
   FLAGS = -O2 -std=c++20 -Dmain=SDL_main -DHWY_SHARED_DEFINE -DLIBDEFLATE_DLL -DAVIF_DLL -DEB_DLL -DJXL_STATIC_DEFINE -DJXL_CMS_STATIC_DEFINE -DLZMA_API_STATIC -DLERC_STATIC -ULIBDEFLATE_DLL -UAVIF_DLL -UEB_DLL
   INCLUDES = -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/include" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/src" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/extern" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/devkit" -IC:/msys64/ucrt64/include/SDL2 -IC:/msys64/ucrt64/include/libpng16 -IC:/msys64/ucrt64/include/rav1e -IC:/msys64/ucrt64/include/svt-av1 -IC:/msys64/ucrt64/include/webp
@@ -258,6 +281,7 @@ build CMakeFiles/nescape.dir/src/rom_loader/findRom.cpp.obj: CXX_COMPILER__nesca
 
 build CMakeFiles/nescape.dir/extern/ini/ini.c.obj: C_COMPILER__nescape_unscanned_Release C$:/Users/User$ PS/OneDrive/Dokumenti/Coding/Github$ projects/NES-Emulator/extern/ini/ini.c || cmake_object_order_depends_target_nescape
   CONFIG = Release
+  DEFINES = -DNESCAPE_DEVKIT
   DEP_FILE = CMakeFiles\nescape.dir\extern\ini\ini.c.obj.d
   FLAGS = -O2 -Dmain=SDL_main -DHWY_SHARED_DEFINE -DLIBDEFLATE_DLL -DAVIF_DLL -DEB_DLL -DJXL_STATIC_DEFINE -DJXL_CMS_STATIC_DEFINE -DLZMA_API_STATIC -DLERC_STATIC -ULIBDEFLATE_DLL -UAVIF_DLL -UEB_DLL
   INCLUDES = -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/include" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/src" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/extern" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/devkit" -IC:/msys64/ucrt64/include/SDL2 -IC:/msys64/ucrt64/include/libpng16 -IC:/msys64/ucrt64/include/rav1e -IC:/msys64/ucrt64/include/svt-av1 -IC:/msys64/ucrt64/include/webp
@@ -267,6 +291,7 @@ build CMakeFiles/nescape.dir/extern/ini/ini.c.obj: C_COMPILER__nescape_unscanned
 
 build CMakeFiles/nescape.dir/extern/blip_buf/blip_buf.c.obj: C_COMPILER__nescape_unscanned_Release C$:/Users/User$ PS/OneDrive/Dokumenti/Coding/Github$ projects/NES-Emulator/extern/blip_buf/blip_buf.c || cmake_object_order_depends_target_nescape
   CONFIG = Release
+  DEFINES = -DNESCAPE_DEVKIT
   DEP_FILE = CMakeFiles\nescape.dir\extern\blip_buf\blip_buf.c.obj.d
   FLAGS = -O2 -Dmain=SDL_main -DHWY_SHARED_DEFINE -DLIBDEFLATE_DLL -DAVIF_DLL -DEB_DLL -DJXL_STATIC_DEFINE -DJXL_CMS_STATIC_DEFINE -DLZMA_API_STATIC -DLERC_STATIC -ULIBDEFLATE_DLL -UAVIF_DLL -UEB_DLL
   INCLUDES = -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/include" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/src" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/extern" -I"C:/Users/User PS/OneDrive/Dokumenti/Coding/Github projects/NES-Emulator/devkit" -IC:/msys64/ucrt64/include/SDL2 -IC:/msys64/ucrt64/include/libpng16 -IC:/msys64/ucrt64/include/rav1e -IC:/msys64/ucrt64/include/svt-av1 -IC:/msys64/ucrt64/include/webp
