@@ -1,0 +1,30 @@
+=== NEScape emulator ===
+
+Version: 0.5.1 pre-release
+Build: development
+Architecture: x64
+Compiler: GCC
+
+=== Nintendo Entertainment System === 
+
+CPU: Ricoh 2A03
+PPU: RP2C02
+APU: 2A03 Audio Processing Unit
+Clock Speed: 1.789773 MHz
+Resolution: 256x240
+Refresh Rate: 60.0988 Hz
+
+=== Support ===
+
+NROM: Supported
+CNROM: Supported
+UxROM: Supported
+AxROM: Supported
+MMC1: Supported
+MMC3: Supported
+
+=== Developer === 
+
+Author: Sega123-dev
+Repository: https://github.com/Sega123-dev/NEScape---an-emulator-project
+Licence: MIT
