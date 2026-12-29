@@ -2,13 +2,6 @@
 #include <iostream>
 #include <string>
 
-// TODO:
-//  System config
-//  CPU,PPU dumps
-//  FPS Count dumps
-//  Current Config settings
-//  Debug layers
-
 enum MSGTYPE
 {
     INFO,
